@@ -1,8 +1,8 @@
 {
   "": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 155,
-  "generatedAt": "2026-12-01T01:44:00.0000000+00:00",
+  "sequence": 156,
+  "generatedAt": "2026-12-01T01:46:08.0000000+00:00",
   "files": [
     {
       "path": "categories.json",
@@ -16,8 +16,8 @@
     },
     {
       "path": "certificates/cert_0847db56391b0d038cd1fac4a8058dca.sig",
-      "sha256": "ee36851c146971cdd194c93888e01f972a9f999ba96e33b7978c6b46b3f85777",
-      "size": 90
+      "sha256": "f8442b7c07cde3dd98665beeab85c80c4977507f4697044228e47a71fdaf362c",
+      "size": 89
     },
     {
       "path": "certificates/cert_08c01ca2710a7f395f90d5ea764f820f.json",
@@ -26,8 +26,8 @@
     },
     {
       "path": "certificates/cert_08c01ca2710a7f395f90d5ea764f820f.sig",
-      "sha256": "34bd6831f38698cc575849298f8880fdd5c2ece685f1657c00e54609cb16c55a",
-      "size": 90
+      "sha256": "2cda51ae27dd7e95805e9b0c65a9877546f42749b2580022811c29bf72d5f3be",
+      "size": 89
     },
     {
       "path": "certificates/cert_0f3c8d979e74b2dd76f6bf9cea203d09.json",
@@ -36,8 +36,8 @@
     },
     {
       "path": "certificates/cert_0f3c8d979e74b2dd76f6bf9cea203d09.sig",
-      "sha256": "db9c5c296f686dfdd4215ff5b12e3c0e266daff6e58af00f80dde9d53e94859d",
-      "size": 90
+      "sha256": "908fda89b167a2bdbc13a466dde59c74ef260b44e4dd1017c3e6aabab1b331dd",
+      "size": 89
     },
     {
       "path": "certificates/cert_1ec60d31501768b730eef9d8ee219c06.json",
@@ -46,8 +46,8 @@
     },
     {
       "path": "certificates/cert_1ec60d31501768b730eef9d8ee219c06.sig",
-      "sha256": "254853513f14a71796401430796f9dfcfae212b53d06e972eb3afafdb07e11b3",
-      "size": 90
+      "sha256": "a556b32975cf85e4ebeb7976bc97f30f56a37ea7033c6bb89e95b14afbc59cfa",
+      "size": 89
     },
     {
       "path": "certificates/cert_2de3c9ca229f808270f5feaf5a768fcf.json",
@@ -56,8 +56,8 @@
     },
     {
       "path": "certificates/cert_2de3c9ca229f808270f5feaf5a768fcf.sig",
-      "sha256": "ef5d930030dcb09419bd396f448e847eabe05b3bb1b8087703567587d24579c2",
-      "size": 90
+      "sha256": "1469633eb1091d2e8cf14e3721802c8dcb76e73a2e6c6e2bc41a8402c961276f",
+      "size": 89
     },
     {
       "path": "certificates/cert_3297969e022607b578fcd383e43c9122.json",
@@ -66,8 +66,8 @@
     },
     {
       "path": "certificates/cert_3297969e022607b578fcd383e43c9122.sig",
-      "sha256": "1f8dda87af3c2af9a5172884749b8c54abc26469c8e66660c0fd0c60dcdcfe6a",
-      "size": 90
+      "sha256": "9823615b2ca97cbf802313e67689c17f52035a733ab8641df420c0a7d358bb81",
+      "size": 89
     },
     {
       "path": "certificates/cert_4f28d56c6846a7c85b4457c742e3a390.json",
@@ -76,8 +76,8 @@
     },
     {
       "path": "certificates/cert_4f28d56c6846a7c85b4457c742e3a390.sig",
-      "sha256": "7a33e9e1409bff03b3b13a8c0026f7ab588ee35b27721bd95112586636ece7fa",
-      "size": 90
+      "sha256": "2204088202dd8c754fc07cbc03035f41683de75392ef87e008d4bbf6bb47ba18",
+      "size": 89
     },
     {
       "path": "certificates/cert_4f65e3b5ae7832dc9525d619af589905.json",
@@ -86,8 +86,8 @@
     },
     {
       "path": "certificates/cert_4f65e3b5ae7832dc9525d619af589905.sig",
-      "sha256": "1eacdc03887b27ca94cbf9b7f89c299b93c29d467cffd806ecc30c3bc6abc08a",
-      "size": 90
+      "sha256": "c3ad15220d56139c089eb70b20b120f85754470eaa84c9b9c52118fa5010f9fa",
+      "size": 89
     },
     {
       "path": "certificates/cert_669c27a5c81aa171bf802c9dac5f63cb.json",
@@ -96,8 +96,8 @@
     },
     {
       "path": "certificates/cert_669c27a5c81aa171bf802c9dac5f63cb.sig",
-      "sha256": "4f1dd615a505263181de6b382b2fc6f8e689863620beaa3bf93988a4d5cbad61",
-      "size": 90
+      "sha256": "0c7e329cf2d07f40a80282f1a17f3daa3c0b7501b93e7f3841297797dbe0bf31",
+      "size": 89
     },
     {
       "path": "certificates/cert_7cc0e4aaea428037548461cd01b9a94f.json",
@@ -106,8 +106,8 @@
     },
     {
       "path": "certificates/cert_7cc0e4aaea428037548461cd01b9a94f.sig",
-      "sha256": "360bd17e4a695358cc95bf8a5df57d4ea5681e9cdfa471c8e391fa328ef225d7",
-      "size": 90
+      "sha256": "185ff558547f24364dc5ea48848184722a3f1ecb5f4a02dabbd6e29411418d54",
+      "size": 89
     },
     {
       "path": "certificates/cert_7fdc410881e5a1181452d677e9950281.json",
@@ -116,8 +116,8 @@
     },
     {
       "path": "certificates/cert_7fdc410881e5a1181452d677e9950281.sig",
-      "sha256": "b00ee6f56dc5115019c7a7d34bc5b615186de726074324a8cb6c16e94bf68b18",
-      "size": 90
+      "sha256": "fd33aed4408d32f0ea255fcaf3d6031098fd66a2b51aa4775c16870f05ba7da5",
+      "size": 89
     },
     {
       "path": "certificates/cert_86a3a9ee00df83e4ae7e21ce35a405e4.json",
@@ -126,8 +126,8 @@
     },
     {
       "path": "certificates/cert_86a3a9ee00df83e4ae7e21ce35a405e4.sig",
-      "sha256": "a06ff8ac7d28e8fae91969ddff2dc7a99c8a8b3fc9b6f9f3933b2a8ea700ab64",
-      "size": 90
+      "sha256": "756b8ecb30cbf9397c9fa0a972c18cce93ae14e40294b21bd59df3639088c7d6",
+      "size": 89
     },
     {
       "path": "certificates/cert_8b7414f6bc39d565f2c0e72ea5a6e3b5.json",
@@ -136,8 +136,8 @@
     },
     {
       "path": "certificates/cert_8b7414f6bc39d565f2c0e72ea5a6e3b5.sig",
-      "sha256": "49e59eed296b7363602c2c506045601531600d97159b4c741825b421f5dbc345",
-      "size": 90
+      "sha256": "f2d1dd401d52bc14b19393de182f60b158a7c279cd7ffc6a3025c18a0c20cda0",
+      "size": 89
     },
     {
       "path": "certificates/cert_8c8eb350d5aa84e85357fe811c13a61e.json",
@@ -146,8 +146,8 @@
     },
     {
       "path": "certificates/cert_8c8eb350d5aa84e85357fe811c13a61e.sig",
-      "sha256": "50a66ec43fbce66b1f4e58046adab4e502505c044b874ec32dc5c6238f8d97f9",
-      "size": 90
+      "sha256": "6ec2c408b4c332958a9b392154a188c668431c68f224386a2a43da91211827dd",
+      "size": 89
     },
     {
       "path": "certificates/cert_8da3bf7b04696bf185248bf08b42b4f5.json",
@@ -156,8 +156,8 @@
     },
     {
       "path": "certificates/cert_8da3bf7b04696bf185248bf08b42b4f5.sig",
-      "sha256": "87d941754db54fd9baf182ed3cf7182887272e12f76dc1493dd070c706324660",
-      "size": 90
+      "sha256": "9a77e80f86301b9f0104be0952d154b75f13b37164be8198bcc6122952d32b20",
+      "size": 89
     },
     {
       "path": "certificates/cert_94eaac43fef51cc1f2cdc9ff1de511f5.json",
@@ -166,8 +166,8 @@
     },
     {
       "path": "certificates/cert_94eaac43fef51cc1f2cdc9ff1de511f5.sig",
-      "sha256": "bcf57d8416886829e6c7e7a2e3c0698769971cd210601dc0d77b948111b31181",
-      "size": 90
+      "sha256": "bf192eb495c63183b28d83e3ee9346022808963b6bf48b838645e793c3c19898",
+      "size": 89
     },
     {
       "path": "certificates/cert_95f0c641ea4de45d047bd4e2d37154ba.json",
@@ -176,8 +176,8 @@
     },
     {
       "path": "certificates/cert_95f0c641ea4de45d047bd4e2d37154ba.sig",
-      "sha256": "6d33aa58e6daa2baa9f75c2b601bf5effcf60c288cf3273098625b3a7ed76e6c",
-      "size": 90
+      "sha256": "2fa5661e363336575f9a556fac669051e1e9e31fd6e689a86bee839c2718d947",
+      "size": 89
     },
     {
       "path": "certificates/cert_9974b9fc2dd4afedc436578a2aa46048.json",
@@ -186,8 +186,8 @@
     },
     {
       "path": "certificates/cert_9974b9fc2dd4afedc436578a2aa46048.sig",
-      "sha256": "caf0352184d2343c2cbde44174b005c669d5a14e8d0e36c0f3d669a8190c0481",
-      "size": 90
+      "sha256": "32235b7f7705f1add1a2de1823a7e7f0246044cb80c8c9f1439197b99812fa87",
+      "size": 89
     },
     {
       "path": "certificates/cert_9e51be795c74b018fa47c7e80e5efe1c.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "certificates/cert_9e51be795c74b018fa47c7e80e5efe1c.sig",
-      "sha256": "0107c46469bd02713315ef96e8cc8b3f16b065d554df8e98cae5831b7f9134a4",
-      "size": 90
+      "sha256": "40dcc6c65ad372d5b0558f07f505fa421eaab826485ab0cf6a050eed8c5751d8",
+      "size": 89
     },
     {
       "path": "certificates/cert_a7cbe69a2f7c06c17e19c41472e2d996.json",
@@ -206,8 +206,8 @@
     },
     {
       "path": "certificates/cert_a7cbe69a2f7c06c17e19c41472e2d996.sig",
-      "sha256": "5a30b74739581413c56b14e492cd31a3481e428aa0c31ae4312c3cc892c42330",
-      "size": 90
+      "sha256": "a70df4a01a0321319eee0ee7bdbfd00fb38284a0e577dd3e1faabc36d5497486",
+      "size": 89
     },
     {
       "path": "certificates/cert_bbc3c01c4fbd30b35075f1c945e68838.json",
@@ -216,8 +216,8 @@
     },
     {
       "path": "certificates/cert_bbc3c01c4fbd30b35075f1c945e68838.sig",
-      "sha256": "1b4e7837b5a30f3e129048663e9f0e252115bee53dd0cfc4b33d42e8ef5aab3a",
-      "size": 90
+      "sha256": "56cc5ef6b7f2ea7eaf5d234e451c9bb1735015ae702743817a8f7e5f547b009b",
+      "size": 89
     },
     {
       "path": "certificates/cert_c1954f6d2e7f4a58934a878774892d42.json",
@@ -226,8 +226,8 @@
     },
     {
       "path": "certificates/cert_c1954f6d2e7f4a58934a878774892d42.sig",
-      "sha256": "67ce8021d9699d2649c1b973a14f49661c89dbe57a93f8fb57f4d89c36635d31",
-      "size": 90
+      "sha256": "e01a632272b369ecb233ca5ddf5fcb364f0290b542855009e0fc6b44082f20a8",
+      "size": 89
     },
     {
       "path": "certificates/cert_c240981952797563babdcdc959e7f4fb.json",
@@ -236,8 +236,8 @@
     },
     {
       "path": "certificates/cert_c240981952797563babdcdc959e7f4fb.sig",
-      "sha256": "854932d2f258b6bc9d7bb8d00b2d2f270a79a19fc012c472f4c31dfc342bf6f4",
-      "size": 90
+      "sha256": "001a3dd0f912c2498e6334e01f6e8432da4a6a13cab13ff7852b7e65951a7ee9",
+      "size": 89
     },
     {
       "path": "certificates/cert_d7655b60f5de5d9d011175c81db374f6.json",
@@ -246,8 +246,8 @@
     },
     {
       "path": "certificates/cert_d7655b60f5de5d9d011175c81db374f6.sig",
-      "sha256": "db7621c533c2d65caac37f542b8d512affdec7b946057a1c4e285bb385a115e6",
-      "size": 90
+      "sha256": "dc91524969f5f668d359cbb86f23500dc422ff3f07a819f29de8bea594f6976b",
+      "size": 89
     },
     {
       "path": "certificates/cert_db71fb64d9549ef79b4d03636a17972d.json",
@@ -256,8 +256,8 @@
     },
     {
       "path": "certificates/cert_db71fb64d9549ef79b4d03636a17972d.sig",
-      "sha256": "e9dc8d10b9f37f694b09815138c5cbe6b3d575924f9050353ce856474d270931",
-      "size": 90
+      "sha256": "7e163a650bb38b499dcb0df176338e25c1e2422c6b1f700525f3d3b314627fa2",
+      "size": 89
     },
     {
       "path": "certificates/cert_ddab76ce61e3b07ef827219022b2d6b5.json",
@@ -266,8 +266,8 @@
     },
     {
       "path": "certificates/cert_ddab76ce61e3b07ef827219022b2d6b5.sig",
-      "sha256": "334fb3eccb892c729c3f5ef32a38240a30121f5b831606f8355402b53ab0ee9a",
-      "size": 90
+      "sha256": "157c25a6e2397e1d86ad25d3c9a7f7626feb2719219506c56b0507f20b316a6c",
+      "size": 89
     },
     {
       "path": "certificates/cert_eb174f226e5fcec700f435000b5d0b1f.json",
@@ -276,8 +276,8 @@
     },
     {
       "path": "certificates/cert_eb174f226e5fcec700f435000b5d0b1f.sig",
-      "sha256": "3c9df4b8b39af718432fa0a631cdc39396de79c2b5cf1675553e08676a04777c",
-      "size": 90
+      "sha256": "ba80326109c86361267018eeaf99be0f0040551a4986db22a5d99d180d6372b1",
+      "size": 89
     },
     {
       "path": "certificates/cert_f20e51fdc51c62480a44a4e6d90ebdfd.json",
@@ -286,8 +286,8 @@
     },
     {
       "path": "certificates/cert_f20e51fdc51c62480a44a4e6d90ebdfd.sig",
-      "sha256": "b1dc3f2f65af2d0a8b7a09a79148d82d2303a385b064a04577905b51dbb2ebbf",
-      "size": 90
+      "sha256": "662e8c6425fd24d803123b8508cb2579b5246a45840b760f1c8023b091b6304a",
+      "size": 89
     },
     {
       "path": "certificates/cert_f34627bdfe0b588ec69f99927f9e66cf.json",
@@ -296,8 +296,8 @@
     },
     {
       "path": "certificates/cert_f34627bdfe0b588ec69f99927f9e66cf.sig",
-      "sha256": "a01a906e4fc042b7f7df2b4bde25788c026deeccf09dd01ea91466cfb9050356",
-      "size": 90
+      "sha256": "9de7c68343d60a5754ed00841a7251ef095432d794aa81681d9a49a536b7054b",
+      "size": 89
     },
     {
       "path": "certificates/cert_fa639551c1f3d277d54c6e42dfdc5fe6.json",
@@ -306,8 +306,8 @@
     },
     {
       "path": "certificates/cert_fa639551c1f3d277d54c6e42dfdc5fe6.sig",
-      "sha256": "382bd97fe9a57a2c12c99cea89368398e8d1f7354b14d2c013aa3f5187577128",
-      "size": 90
+      "sha256": "2c482aa5092a6ae1416f1720eab6fcc5b0ffb4b212e4f83c438682c39a0521d1",
+      "size": 89
     },
     {
       "path": "icon-packs/com.dodecadev.powered-steel/manifest.json",
