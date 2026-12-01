@@ -1,0 +1,7 @@
+{
+  "number": 1,
+  "title": "Welcome to DeckLink! 🎉",
+  "publishedAt": "2026-12-01T00:00:00Z",
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "content": "Welcome to **DeckLink** by **Yeek Ltd** — the 100% free, open-source control surface for Windows PCs, phones, and older Android tablets!\n\n### What's included\n- **DeckLink Desktop** — Customize profiles, folders, buttons, sliders, gauges, automations, and widgets.\n- **Free Open-Source Mobile & Tablet App** — Native Flutter companion app built for modern phones and **older Android 5.0+ tablets**, with QR code pairing and LAN auto-discovery.\n- **DeckLink Store Registry** — Browse and install 41+ compatible plugins and icon packs right inside DeckLink.\n\n### Connect your phone or tablet\nClick the **Wi-Fi icon** in the top-right corner of DeckLink to view your QR code and 6-digit pairing code, then open **DeckLink** on Android and tap **Scan QR**.\n\n### Links\n- Desktop App: https://github.com/Yeek-Ltd/DeckLink\n- Mobile & Tablet App: https://github.com/Yeek-Ltd/DeckLink-Mobile\n- Store Registry: https://github.com/Yeek-Ltd/DeckLink-Store-Registry\n- Yeek Ltd: https://github.com/Yeek-Ltd\n\nEnjoy DeckLink! 🚀"
+}
