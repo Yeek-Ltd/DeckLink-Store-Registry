@@ -1,8 +1,8 @@
 {
-  "": "schemas/registry-manifest.schema.json",
+  "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 156,
-  "generatedAt": "2026-12-01T01:46:08.0000000+00:00",
+  "sequence": 157,
+  "generatedAt": "2026-12-01T02:06:01.0000000+00:00",
   "files": [
     {
       "path": "categories.json",

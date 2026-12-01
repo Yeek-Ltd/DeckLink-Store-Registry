@@ -13,8 +13,8 @@
 
 This repository hosts the package catalog and release announcements consumed by [DeckLink Desktop](https://github.com/Yeek-Ltd/DeckLink):
 
-- **`plugins/`** — 41+ out-of-process DeckLink / Macro Deck 3 plugins
-- **`icon-packs/`** — 6 curated icon packs
+- **`plugins/`** — 41+ open-source out-of-process DeckLink / Macro Deck 3 plugins
+- **`icon-packs/`** — 5 curated open-licensed icon packs
 - **`templates/`** — Profile, folder, widget, and automation templates
 - **`announcements/latest.json`** — Live announcement banner shown to DeckLink Desktop users (bump `"number"` to publish a new announcement)
 
@@ -32,11 +32,16 @@ Announcements are fetched from:
 https://raw.githubusercontent.com/Yeek-Ltd/DeckLink-Store-Registry/main/announcements/latest.json
 ```
 
-## Publishing a Plugin
+## Publishing a Plugin or Icon Pack
 
-1. Build your plugin using [Yeek-Ltd/DeckLink-Plugin-Template](https://github.com/Yeek-Ltd/DeckLink-Plugin-Template) (see [Yeek-Ltd/DeckLink-Sample-Plugins](https://github.com/Yeek-Ltd/DeckLink-Sample-Plugins) for full examples).
-2. Host your `.macroDeckPlugin` release artifact over HTTPS (e.g., GitHub Releases).
-3. Add the plugin manifest & version entry under `plugins/<plugin-id>/`, register it in `index.json`, and update `registry-manifest.json` SHA-256 hashes.
+Community submissions are welcome via Pull Request! See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the full step-by-step guide and manifest templates.
+
+Quick overview:
+
+1. Build your plugin using [Yeek-Ltd/DeckLink-Plugin-Template](https://github.com/Yeek-Ltd/DeckLink-Plugin-Template) (see [Yeek-Ltd/DeckLink-Sample-Plugins](https://github.com/Yeek-Ltd/DeckLink-Sample-Plugins) for examples).
+2. Host your `.macroDeckPlugin` (or `.macroDeckIconPack`) and icon over HTTPS (GitHub Releases recommended) and compute exact hashes with `python scripts/rebuild_manifest.py --hash <file>`.
+3. Add your manifest & version entry under `plugins/<package-id>/` (or `icon-packs/<package-id>/`) and register the ID alphabetically in `index.json`.
+4. Run `python scripts/rebuild_manifest.py` to regenerate `registry-manifest.json` and verify validation passes, then open a Pull Request.
 
 ## Ecosystem by [Yeek Ltd](https://github.com/Yeek-Ltd)
 
