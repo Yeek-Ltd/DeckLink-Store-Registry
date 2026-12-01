@@ -1,7 +1,7 @@
 {
   "$schema": "schemas/index.schema.json",
   "version": 1,
-  "generatedAt": "2026-10-27T18:10:37.7054689+00:00",
+  "generatedAt": "2026-12-01T01:36:30.0000000+00:00",
   "plugins": [
     "app.counttogether.counttogether-macro-deck-plugin",
     "com.amireux999000.netease-cloud-pilot",
@@ -47,7 +47,6 @@
   ],
   "iconPacks": [
     "com.dodecadev.powered-steel",
-    "com.fire.black-gold-luxury",
     "com.simplyjames.mdi-icons",
     "com.suchbyte.colorful-generic-icons",
     "exe.radioactive.simple-hand-drawn-icons-black",

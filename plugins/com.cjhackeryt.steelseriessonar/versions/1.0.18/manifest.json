@@ -1,31 +1,31 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.steelseriessonar/1.0.18/com.cjhackeryt.steelseriessonar-v1.0.18.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.cjhackeryt.steelseriessonar-v1.0.18-c308cfd89a27.macroDeckPlugin",
   "sha256": "c308cfd89a270695691cffa8397242b235417b82ed11846a6a18fc56952c876b",
   "size": 809057,
   "uploadedAt": "2026-09-21T06:25:24.444714+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.steelseriessonar/assets/7b3e86102b6df2a0-7b3e86102b6df2a06725598638cdbb1b00da48833232a9c7ceb3bef8eb815fbc.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.cjhackeryt.steelseriessonar-v1.0.18-7b3e86102b6d.svg",
       "sha256": "7b3e86102b6df2a06725598638cdbb1b00da48833232a9c7ceb3bef8eb815fbc",
       "size": 7080,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.steelseriessonar/assets/ea1cc5314a124c08-ea1cc5314a124c08e6b1723be7b015a9c7b3c924355488b6f83ad19354f406e7.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.steelseriessonar-v1.0.18-0-ea1cc5314a12.png",
         "sha256": "ea1cc5314a124c08e6b1723be7b015a9c7b3c924355488b6f83ad19354f406e7",
         "size": 124878,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.steelseriessonar/assets/b58a1612bfae86e0-b58a1612bfae86e05ea54333a515843adb633cbb3488ed755a4a7fe0a4bb8eea.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.steelseriessonar-v1.0.18-1-b58a1612bfae.png",
         "sha256": "b58a1612bfae86e05ea54333a515843adb633cbb3488ed755a4a7fe0a4bb8eea",
         "size": 45377,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.steelseriessonar/assets/946cfe99fc552466-946cfe99fc55246692b6ee3a13723b4138831f6c9ddb6c1859cb0f67c6a672e4.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.steelseriessonar-v1.0.18-2-946cfe99fc55.png",
         "sha256": "946cfe99fc55246692b6ee3a13723b4138831f6c9ddb6c1859cb0f67c6a672e4",
         "size": 71016,
         "contentType": "image/png"

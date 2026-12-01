@@ -1,25 +1,25 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.tuya-control/1.0.6/com.tabsik12.tuya-control-v1.0.6.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.tabsik12.tuya-control-v1.0.6-c7b2a6909891.macroDeckPlugin",
   "sha256": "c7b2a69098914679c36d2186657a89fc134f9acb164308cec2c344e0544df8d4",
   "size": 1430390,
   "uploadedAt": "2026-10-15T12:34:18.60039+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.tuya-control/assets/a761dec649ea5f5b-a761dec649ea5f5b7afa6b4475b75a32e39c8028ee8bed2c2c5aa28efcfe558d.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.tabsik12.tuya-control-v1.0.6-a761dec649ea.svg",
       "sha256": "a761dec649ea5f5b7afa6b4475b75a32e39c8028ee8bed2c2c5aa28efcfe558d",
       "size": 429,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.tuya-control/assets/f87528560aad749e-f87528560aad749ea58505cf00cd4b673f44cd560e30b13a402e6c77db21fd04.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.tabsik12.tuya-control-v1.0.6-0-f87528560aad.png",
         "sha256": "f87528560aad749ea58505cf00cd4b673f44cd560e30b13a402e6c77db21fd04",
         "size": 55491,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.tuya-control/assets/e6dc9d818c16f687-e6dc9d818c16f687ae15ae36a19d4be6248e83177e6d0848e37f36bd96fdc01f.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.tabsik12.tuya-control-v1.0.6-1-e6dc9d818c16.png",
         "sha256": "e6dc9d818c16f687ae15ae36a19d4be6248e83177e6d0848e37f36bd96fdc01f",
         "size": 11282,
         "contentType": "image/png"

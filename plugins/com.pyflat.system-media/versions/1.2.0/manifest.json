@@ -1,31 +1,31 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.system-media/1.2.0/com.pyflat.system-media-v1.2.0.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.pyflat.system-media-v1.2.0-9c286454a629.macroDeckPlugin",
   "sha256": "9c286454a62946612fe8acd5402474218ab9d423072e30974f6f71749ee877ab",
   "size": 10440928,
   "uploadedAt": "2026-10-19T17:25:26.420152+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.system-media/assets/cd698a893b26ec41-cd698a893b26ec41b33cfbae049799806274271a6f1d1e7c30f885d4154a1356.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.pyflat.system-media-v1.2.0-cd698a893b26.svg",
       "sha256": "cd698a893b26ec41b33cfbae049799806274271a6f1d1e7c30f885d4154a1356",
       "size": 226,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.system-media/assets/f3016c8d175ef45c-f3016c8d175ef45c26e636750fc46d924c9ce7c6091fca90434450fb54534d45.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.pyflat.system-media-v1.2.0-0-f3016c8d175e.png",
         "sha256": "f3016c8d175ef45c26e636750fc46d924c9ce7c6091fca90434450fb54534d45",
         "size": 73392,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.system-media/assets/33c241b0bc7ac47b-33c241b0bc7ac47bb84e5a1eaadb4348ae771545f2da75704141ade6f19eb9da.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.pyflat.system-media-v1.2.0-1-33c241b0bc7a.png",
         "sha256": "33c241b0bc7ac47bb84e5a1eaadb4348ae771545f2da75704141ade6f19eb9da",
         "size": 91586,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.system-media/assets/d99047497d04aa1e-d99047497d04aa1e189474e63ed65661d95caf40fdc6b06ef20cbd6ec39ea32d.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.pyflat.system-media-v1.2.0-2-d99047497d04.png",
         "sha256": "d99047497d04aa1e189474e63ed65661d95caf40fdc6b06ef20cbd6ec39ea32d",
         "size": 86732,
         "contentType": "image/png"

@@ -1,19 +1,19 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/1.1.0/com.sarti2004.metronome-v1.1.0.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.sarti2004.metronome-v1.1.0-9c2a994a67cd.macroDeckPlugin",
   "sha256": "9c2a994a67cd883f94e8be68d2b6566133095ca11b303e786bbf79de56b02924",
   "size": 3893921,
   "uploadedAt": "2026-10-22T17:32:14.490498+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/assets/b1aaa76dfef00c01-b1aaa76dfef00c01f29ba967415f4ab73387c82bec570567940a2523f0324a78.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.sarti2004.metronome-v1.1.0-b1aaa76dfef0.svg",
       "sha256": "b1aaa76dfef00c01f29ba967415f4ab73387c82bec570567940a2523f0324a78",
       "size": 7749,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.sarti2004.metronome/assets/14afbb8b71cc96a0-14afbb8b71cc96a01d670aeb38a5a2dda001b04e7c694af8a7412c7ecf41365d.jpg",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.sarti2004.metronome-v1.1.0-0-14afbb8b71cc.jpg",
         "sha256": "14afbb8b71cc96a01d670aeb38a5a2dda001b04e7c694af8a7412c7ecf41365d",
         "size": 132375,
         "contentType": "image/jpeg"

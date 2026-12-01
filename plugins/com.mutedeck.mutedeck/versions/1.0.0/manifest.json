@@ -1,31 +1,31 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.mutedeck.mutedeck/1.0.0/com.mutedeck.mutedeck-v1.0.0.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.mutedeck.mutedeck-v1.0.0-2e58290270d4.macroDeckPlugin",
   "sha256": "2e58290270d42ec9c4fac697eac7cb716e852160e0f58c410fbbc3d330fa453a",
   "size": 2439672,
   "uploadedAt": "2026-10-22T10:38:12.975792+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.mutedeck.mutedeck/assets/8f4deee936817888-8f4deee936817888cbe6b1823eb3a5d79b73be879ca34f2aa942b2bbc9be030c.png",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.mutedeck.mutedeck-v1.0.0-8f4deee93681.png",
       "sha256": "8f4deee936817888cbe6b1823eb3a5d79b73be879ca34f2aa942b2bbc9be030c",
       "size": 26923,
       "contentType": "image/png"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.mutedeck.mutedeck/assets/28fafb278073be3d-28fafb278073be3dea1cca99a9b05143f51b8d99b846c4c86ddad6a205bd50c4.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.mutedeck.mutedeck-v1.0.0-0-28fafb278073.png",
         "sha256": "28fafb278073be3dea1cca99a9b05143f51b8d99b846c4c86ddad6a205bd50c4",
         "size": 181076,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.mutedeck.mutedeck/assets/dcbfdfd083b386a0-dcbfdfd083b386a0660429f5d58d802feba339cd2f5ad37b7378639daed8b132.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.mutedeck.mutedeck-v1.0.0-1-dcbfdfd083b3.png",
         "sha256": "dcbfdfd083b386a0660429f5d58d802feba339cd2f5ad37b7378639daed8b132",
         "size": 175925,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.mutedeck.mutedeck/assets/96642b3a01e425f2-96642b3a01e425f213ec5ac3caeedb6fdcec5282c8ae69d750a36ed3701c3831.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.mutedeck.mutedeck-v1.0.0-2-96642b3a01e4.png",
         "sha256": "96642b3a01e425f213ec5ac3caeedb6fdcec5282c8ae69d750a36ed3701c3831",
         "size": 257619,
         "contentType": "image/png"

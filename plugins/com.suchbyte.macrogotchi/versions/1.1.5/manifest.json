@@ -1,31 +1,31 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.macrogotchi/1.1.5/com.suchbyte.macrogotchi-v1.1.5.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.suchbyte.macrogotchi-v1.1.5-19f8ca92bf03.macroDeckPlugin",
   "sha256": "19f8ca92bf03a52ab7163b5a12ff32db38abc0a870ac007f653c6f2defbeacca",
   "size": 2294993,
   "uploadedAt": "2026-09-18T14:38:48.334069+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.macrogotchi/assets/7fae6325acc4f2d2-7fae6325acc4f2d2c14b6fc244c03a7b8092562868dd3e77783ba18e4b85e93c.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.suchbyte.macrogotchi-v1.1.5-7fae6325acc4.svg",
       "sha256": "7fae6325acc4f2d2c14b6fc244c03a7b8092562868dd3e77783ba18e4b85e93c",
       "size": 386,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.macrogotchi/assets/ba413eb9a04a3daa-ba413eb9a04a3daa.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.suchbyte.macrogotchi-v1.1.5-0-ba413eb9a04a.png",
         "sha256": "ba413eb9a04a3daa4c417d90a5bacf2fb04f691ce3d0283b2832ee8e2e5e080e",
         "size": 112528,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.macrogotchi/assets/3621354581583b2e-3621354581583b2e.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.suchbyte.macrogotchi-v1.1.5-1-362135458158.png",
         "sha256": "3621354581583b2e40de888ffa7c4d88b96197baaf0e4eac9c546a54ec574599",
         "size": 17011,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.suchbyte.macrogotchi/assets/9dd043ebf0e9332b-9dd043ebf0e9332b.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.suchbyte.macrogotchi-v1.1.5-2-9dd043ebf0e9.png",
         "sha256": "9dd043ebf0e9332b5b4b61df893a424ca480874c378bb58fef67c07c81e231a7",
         "size": 26798,
         "contentType": "image/png"

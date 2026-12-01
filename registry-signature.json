@@ -1,8 +1,0 @@
-{
-  "$schema": "schemas/registry-signature.schema.json",
-  "schemaVersion": 1,
-  "algorithm": "ed25519",
-  "keyId": "cert_8c8eb350d5aa84e85357fe811c13a61e",
-  "value": "adm3wT1yTM0HyvONjXJ9VFf/XPEXBjmpAdQLtjfCMxwkiTcXcnXvm2Q5ZZ/lsDAz6otv5ENi6KWHrVoRRYwQBw==",
-  "signedAt": "2026-10-29T21:01:20.9460096+00:00"
-}

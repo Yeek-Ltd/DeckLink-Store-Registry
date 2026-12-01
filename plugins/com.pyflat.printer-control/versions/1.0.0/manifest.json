@@ -1,25 +1,25 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.printer-control/1.0.0/com.pyflat.printer-control-v1.0.0.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.pyflat.printer-control-v1.0.0-b5471dce4976.macroDeckPlugin",
   "sha256": "b5471dce4976886337e2b410dd4fc2fa68041b647ae841eee9f222cdec8eb603",
   "size": 3002980,
   "uploadedAt": "2026-10-04T17:28:36.28291+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.printer-control/assets/9e7b2439cadd108a-9e7b2439cadd108a95132f1ebe9a4f9b1cc7b4c3e587e97b2ab65c8b9dacb0a7.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.pyflat.printer-control-v1.0.0-9e7b2439cadd.svg",
       "sha256": "9e7b2439cadd108a95132f1ebe9a4f9b1cc7b4c3e587e97b2ab65c8b9dacb0a7",
       "size": 301,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.printer-control/assets/a07f409af341b30f-a07f409af341b30f167d18b49a2d5b1ab80b3b1adaceba30877d7d37c34ed82b.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.pyflat.printer-control-v1.0.0-0-a07f409af341.png",
         "sha256": "a07f409af341b30f167d18b49a2d5b1ab80b3b1adaceba30877d7d37c34ed82b",
         "size": 14973,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.pyflat.printer-control/assets/9b7f55c3cb737132-9b7f55c3cb737132c1f4c395abbc07f8042fd834d93aef874d4b518609e8aa00.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.pyflat.printer-control-v1.0.0-1-9b7f55c3cb73.png",
         "sha256": "9b7f55c3cb737132c1f4c395abbc07f8042fd834d93aef874d4b518609e8aa00",
         "size": 7777,
         "contentType": "image/png"

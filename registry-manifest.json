@@ -1,443 +1,423 @@
 {
   "$schema": "schemas/registry-manifest.schema.json",
   "schemaVersion": 1,
-  "sequence": 153,
-  "generatedAt": "2026-10-29T21:01:20.9388752+00:00",
+  "sequence": 154,
+  "generatedAt": "2026-12-01T01:39:46.0000000+00:00",
   "files": [
     {
       "path": "categories.json",
-      "sha256": "60c12082385a82c943387afdccbf0a32696d9c731e6093deea3eea92c0adc255",
-      "size": 2179
+      "sha256": "8ababd62fc5a3ea836f9b28dfae7e6fe79209edb549be12b1bc24b9323c83675",
+      "size": 2281
     },
     {
       "path": "certificates/cert_0847db56391b0d038cd1fac4a8058dca.json",
-      "sha256": "fbbe33e6cf8e98f58209537799a45799ddfe765c06b97e42221e71f4cfd1aec3",
-      "size": 579
+      "sha256": "6967d3c5c19312b12903e64d40eb4c0bc18b6dda9457159dd13c2bcc2ab25271",
+      "size": 598
     },
     {
       "path": "certificates/cert_0847db56391b0d038cd1fac4a8058dca.sig",
-      "sha256": "f8442b7c07cde3dd98665beeab85c80c4977507f4697044228e47a71fdaf362c",
-      "size": 89
+      "sha256": "ee36851c146971cdd194c93888e01f972a9f999ba96e33b7978c6b46b3f85777",
+      "size": 90
     },
     {
       "path": "certificates/cert_08c01ca2710a7f395f90d5ea764f820f.json",
-      "sha256": "a523c182f90aa88143dd0120fa1d65c0e501f7e40f661c9663ba743a4f422805",
-      "size": 571
+      "sha256": "70297167a3e2d7025ab0baa98466a5d2467cdf2b3822326bec6db5820d25b743",
+      "size": 590
     },
     {
       "path": "certificates/cert_08c01ca2710a7f395f90d5ea764f820f.sig",
-      "sha256": "2cda51ae27dd7e95805e9b0c65a9877546f42749b2580022811c29bf72d5f3be",
-      "size": 89
+      "sha256": "34bd6831f38698cc575849298f8880fdd5c2ece685f1657c00e54609cb16c55a",
+      "size": 90
     },
     {
       "path": "certificates/cert_0f3c8d979e74b2dd76f6bf9cea203d09.json",
-      "sha256": "7c2de5e0de3032e2e108da7c563aa955e0b95b45c004a4e2a149b0c52a7999c1",
-      "size": 574
+      "sha256": "d5ad4f3b46794f7f2ff1407847a95d7aee1816b80d849e83ae72c07864f92d58",
+      "size": 593
     },
     {
       "path": "certificates/cert_0f3c8d979e74b2dd76f6bf9cea203d09.sig",
-      "sha256": "908fda89b167a2bdbc13a466dde59c74ef260b44e4dd1017c3e6aabab1b331dd",
-      "size": 89
+      "sha256": "db9c5c296f686dfdd4215ff5b12e3c0e266daff6e58af00f80dde9d53e94859d",
+      "size": 90
     },
     {
       "path": "certificates/cert_1ec60d31501768b730eef9d8ee219c06.json",
-      "sha256": "d005acb1be52114e96117181a8d4955cc770ce59caad97d38f456b3e91bcddb9",
-      "size": 607
+      "sha256": "11f720585c1bb249d88f830f4fcd35b219db3cce100ac920d9769ac2b8cdcd90",
+      "size": 626
     },
     {
       "path": "certificates/cert_1ec60d31501768b730eef9d8ee219c06.sig",
-      "sha256": "a556b32975cf85e4ebeb7976bc97f30f56a37ea7033c6bb89e95b14afbc59cfa",
-      "size": 89
+      "sha256": "254853513f14a71796401430796f9dfcfae212b53d06e972eb3afafdb07e11b3",
+      "size": 90
     },
     {
       "path": "certificates/cert_2de3c9ca229f808270f5feaf5a768fcf.json",
-      "sha256": "67dd81abba3a8e133cbe06e1c73d4c8f44d9d6beee7819d50293a5f2fc22ad92",
-      "size": 569
+      "sha256": "0fa0e9acca727ad3994e74ebb4e9075a49164fa07b354388fb4945f7b84eecd9",
+      "size": 588
     },
     {
       "path": "certificates/cert_2de3c9ca229f808270f5feaf5a768fcf.sig",
-      "sha256": "1469633eb1091d2e8cf14e3721802c8dcb76e73a2e6c6e2bc41a8402c961276f",
-      "size": 89
+      "sha256": "ef5d930030dcb09419bd396f448e847eabe05b3bb1b8087703567587d24579c2",
+      "size": 90
     },
     {
       "path": "certificates/cert_3297969e022607b578fcd383e43c9122.json",
-      "sha256": "5614a6cef086d4c6aa1c381ddc3dbce73ebe997d9c792f908c132ec878173d3b",
-      "size": 575
+      "sha256": "9ff2f176af7591684e9819dd809f2f5837c1f5668640b1ea3a273a851e722e97",
+      "size": 594
     },
     {
       "path": "certificates/cert_3297969e022607b578fcd383e43c9122.sig",
-      "sha256": "9823615b2ca97cbf802313e67689c17f52035a733ab8641df420c0a7d358bb81",
-      "size": 89
+      "sha256": "1f8dda87af3c2af9a5172884749b8c54abc26469c8e66660c0fd0c60dcdcfe6a",
+      "size": 90
     },
     {
       "path": "certificates/cert_4f28d56c6846a7c85b4457c742e3a390.json",
-      "sha256": "b3dfa7d3e7b7a0e5e2675778d1aa28f9e91047720c5b99646654cb51295a3c28",
-      "size": 583
+      "sha256": "d27987a463c80856c51c36e02a7b57875c4ba2cc03cf5a1801bcf60fc9edb1d5",
+      "size": 602
     },
     {
       "path": "certificates/cert_4f28d56c6846a7c85b4457c742e3a390.sig",
-      "sha256": "2204088202dd8c754fc07cbc03035f41683de75392ef87e008d4bbf6bb47ba18",
-      "size": 89
+      "sha256": "7a33e9e1409bff03b3b13a8c0026f7ab588ee35b27721bd95112586636ece7fa",
+      "size": 90
     },
     {
       "path": "certificates/cert_4f65e3b5ae7832dc9525d619af589905.json",
-      "sha256": "af326ddeae2aa3022ca01433d59ae4d8f3d2aa3c1cfb5764e10db06428918f99",
-      "size": 609
+      "sha256": "f080543c36f10dccbf8276b908f6b262929c8882316b25531e0a69ed65f3d26f",
+      "size": 628
     },
     {
       "path": "certificates/cert_4f65e3b5ae7832dc9525d619af589905.sig",
-      "sha256": "c3ad15220d56139c089eb70b20b120f85754470eaa84c9b9c52118fa5010f9fa",
-      "size": 89
+      "sha256": "1eacdc03887b27ca94cbf9b7f89c299b93c29d467cffd806ecc30c3bc6abc08a",
+      "size": 90
     },
     {
       "path": "certificates/cert_669c27a5c81aa171bf802c9dac5f63cb.json",
-      "sha256": "36b3167583569137f2f6b16a5da618d0503547955e6056ec86704ee07d393d10",
-      "size": 579
+      "sha256": "72df7701147056454af21a98c7fb2a4ee39642c931d2e9288c8279a986850568",
+      "size": 598
     },
     {
       "path": "certificates/cert_669c27a5c81aa171bf802c9dac5f63cb.sig",
-      "sha256": "0c7e329cf2d07f40a80282f1a17f3daa3c0b7501b93e7f3841297797dbe0bf31",
-      "size": 89
+      "sha256": "4f1dd615a505263181de6b382b2fc6f8e689863620beaa3bf93988a4d5cbad61",
+      "size": 90
     },
     {
       "path": "certificates/cert_7cc0e4aaea428037548461cd01b9a94f.json",
-      "sha256": "a6f89a45e484eae00ea5d8f7eb343f4ade4b466daf4e86dd56ad3d397d2899d4",
-      "size": 540
+      "sha256": "c21115cca17eab07d74dfe360b85c81fd6262920ac67a768273a0df4053120c1",
+      "size": 559
     },
     {
       "path": "certificates/cert_7cc0e4aaea428037548461cd01b9a94f.sig",
-      "sha256": "185ff558547f24364dc5ea48848184722a3f1ecb5f4a02dabbd6e29411418d54",
-      "size": 89
+      "sha256": "360bd17e4a695358cc95bf8a5df57d4ea5681e9cdfa471c8e391fa328ef225d7",
+      "size": 90
     },
     {
       "path": "certificates/cert_7fdc410881e5a1181452d677e9950281.json",
-      "sha256": "1399fbf1e895fa47ae5a342b69e2f1806a29d9772cb75f8273c044e6ba92c5d8",
-      "size": 579
+      "sha256": "8e4ed7f3ca0d00e7803a4ad1905c5972266d949d7cf4ed6f0b79882867e4250c",
+      "size": 598
     },
     {
       "path": "certificates/cert_7fdc410881e5a1181452d677e9950281.sig",
-      "sha256": "fd33aed4408d32f0ea255fcaf3d6031098fd66a2b51aa4775c16870f05ba7da5",
-      "size": 89
+      "sha256": "b00ee6f56dc5115019c7a7d34bc5b615186de726074324a8cb6c16e94bf68b18",
+      "size": 90
     },
     {
       "path": "certificates/cert_86a3a9ee00df83e4ae7e21ce35a405e4.json",
-      "sha256": "23c4fe7864751938187493f814a778ed4aba92d6e6b980dd6ecfb6b0da41be32",
-      "size": 586
+      "sha256": "3c9531d6bcc78e0986b6d8a16dc216d895ed968911d30fa4e7ecdec79afa56c1",
+      "size": 605
     },
     {
       "path": "certificates/cert_86a3a9ee00df83e4ae7e21ce35a405e4.sig",
-      "sha256": "756b8ecb30cbf9397c9fa0a972c18cce93ae14e40294b21bd59df3639088c7d6",
-      "size": 89
+      "sha256": "a06ff8ac7d28e8fae91969ddff2dc7a99c8a8b3fc9b6f9f3933b2a8ea700ab64",
+      "size": 90
     },
     {
       "path": "certificates/cert_8b7414f6bc39d565f2c0e72ea5a6e3b5.json",
-      "sha256": "c24c716ae2e2ac007aae3901e3c837f09d1150839288bb6a1f605f4216901994",
-      "size": 581
+      "sha256": "a3e23df8152be02142f0c9eec84eab0ba8ead131f0ae417ce099263142246185",
+      "size": 600
     },
     {
       "path": "certificates/cert_8b7414f6bc39d565f2c0e72ea5a6e3b5.sig",
-      "sha256": "f2d1dd401d52bc14b19393de182f60b158a7c279cd7ffc6a3025c18a0c20cda0",
-      "size": 89
+      "sha256": "49e59eed296b7363602c2c506045601531600d97159b4c741825b421f5dbc345",
+      "size": 90
     },
     {
       "path": "certificates/cert_8c8eb350d5aa84e85357fe811c13a61e.json",
-      "sha256": "147a71a453c1462d16e4ad966ac674639f6e33be308b14b002bbc9161fe1d882",
-      "size": 603
+      "sha256": "75a4e44514612dc21443158dd3ef8ba6f5a20cbe2fbee94f09beeafda53188aa",
+      "size": 622
     },
     {
       "path": "certificates/cert_8c8eb350d5aa84e85357fe811c13a61e.sig",
-      "sha256": "6ec2c408b4c332958a9b392154a188c668431c68f224386a2a43da91211827dd",
-      "size": 89
+      "sha256": "50a66ec43fbce66b1f4e58046adab4e502505c044b874ec32dc5c6238f8d97f9",
+      "size": 90
     },
     {
       "path": "certificates/cert_8da3bf7b04696bf185248bf08b42b4f5.json",
-      "sha256": "fc278bbdf52f0cbed60fc8c5905b3b89739d2ac4a4a1e2feaf58702d6082470a",
-      "size": 631
+      "sha256": "f402744b047c93d370798fa878a766db1dfee86cc12acdfd4be1ea926624d139",
+      "size": 650
     },
     {
       "path": "certificates/cert_8da3bf7b04696bf185248bf08b42b4f5.sig",
-      "sha256": "9a77e80f86301b9f0104be0952d154b75f13b37164be8198bcc6122952d32b20",
-      "size": 89
+      "sha256": "87d941754db54fd9baf182ed3cf7182887272e12f76dc1493dd070c706324660",
+      "size": 90
     },
     {
       "path": "certificates/cert_94eaac43fef51cc1f2cdc9ff1de511f5.json",
-      "sha256": "b0422238d4d0745f346e0e2525c330e29b399e3e4415b0712564709c79091618",
-      "size": 583
+      "sha256": "1c3bb699cf97163f5bddf6da9411177562f104039c13e2b32b975451e272d6c5",
+      "size": 602
     },
     {
       "path": "certificates/cert_94eaac43fef51cc1f2cdc9ff1de511f5.sig",
-      "sha256": "bf192eb495c63183b28d83e3ee9346022808963b6bf48b838645e793c3c19898",
-      "size": 89
+      "sha256": "bcf57d8416886829e6c7e7a2e3c0698769971cd210601dc0d77b948111b31181",
+      "size": 90
     },
     {
       "path": "certificates/cert_95f0c641ea4de45d047bd4e2d37154ba.json",
-      "sha256": "052531e6c43e682ebe58e2c9c063dc0c0e49a860b07d84426c839e0101412b3a",
-      "size": 581
+      "sha256": "dfc58ab23744bd2caf69b3e335e7dccbf8a09d394bacd0af32fcbf7bf767defc",
+      "size": 600
     },
     {
       "path": "certificates/cert_95f0c641ea4de45d047bd4e2d37154ba.sig",
-      "sha256": "2fa5661e363336575f9a556fac669051e1e9e31fd6e689a86bee839c2718d947",
-      "size": 89
+      "sha256": "6d33aa58e6daa2baa9f75c2b601bf5effcf60c288cf3273098625b3a7ed76e6c",
+      "size": 90
     },
     {
       "path": "certificates/cert_9974b9fc2dd4afedc436578a2aa46048.json",
-      "sha256": "9d59a39f8b4ce08bdca6729b32e1a4a30148d67e8402fd81c98fcfd205feb6c3",
-      "size": 576
+      "sha256": "46f42c543edd4d2916abb9d9a26539dc71063cb10cc03177357272a01a054569",
+      "size": 595
     },
     {
       "path": "certificates/cert_9974b9fc2dd4afedc436578a2aa46048.sig",
-      "sha256": "32235b7f7705f1add1a2de1823a7e7f0246044cb80c8c9f1439197b99812fa87",
-      "size": 89
+      "sha256": "caf0352184d2343c2cbde44174b005c669d5a14e8d0e36c0f3d669a8190c0481",
+      "size": 90
     },
     {
       "path": "certificates/cert_9e51be795c74b018fa47c7e80e5efe1c.json",
-      "sha256": "49010584a45652ea4fff3ca2ad701ab91bd4beb2522328ffea589696f75928b4",
-      "size": 570
+      "sha256": "cede31f5fd21fde992bccd1e110bb1ff8dee09f1113918381ab30404fb8f4a8e",
+      "size": 589
     },
     {
       "path": "certificates/cert_9e51be795c74b018fa47c7e80e5efe1c.sig",
-      "sha256": "40dcc6c65ad372d5b0558f07f505fa421eaab826485ab0cf6a050eed8c5751d8",
-      "size": 89
+      "sha256": "0107c46469bd02713315ef96e8cc8b3f16b065d554df8e98cae5831b7f9134a4",
+      "size": 90
     },
     {
       "path": "certificates/cert_a7cbe69a2f7c06c17e19c41472e2d996.json",
-      "sha256": "24a1ef98d6a0b6f58b583621655392e2611501203aaf6a27ad248226e6393622",
-      "size": 576
+      "sha256": "141bb8692aa58f7ac69452e1f06a757beced8e5acb36f06cb73f8353e8ed3d9f",
+      "size": 595
     },
     {
       "path": "certificates/cert_a7cbe69a2f7c06c17e19c41472e2d996.sig",
-      "sha256": "a70df4a01a0321319eee0ee7bdbfd00fb38284a0e577dd3e1faabc36d5497486",
-      "size": 89
+      "sha256": "5a30b74739581413c56b14e492cd31a3481e428aa0c31ae4312c3cc892c42330",
+      "size": 90
     },
     {
       "path": "certificates/cert_bbc3c01c4fbd30b35075f1c945e68838.json",
-      "sha256": "fe09124b5918b86a985181e2755a45f0234ab8a89e4950ffb408f5029610ef71",
-      "size": 580
+      "sha256": "9f06a422c3436d7d0d9733d494026add21879f8ed2a8e62b07d7b02d1dbbdf8f",
+      "size": 599
     },
     {
       "path": "certificates/cert_bbc3c01c4fbd30b35075f1c945e68838.sig",
-      "sha256": "56cc5ef6b7f2ea7eaf5d234e451c9bb1735015ae702743817a8f7e5f547b009b",
-      "size": 89
+      "sha256": "1b4e7837b5a30f3e129048663e9f0e252115bee53dd0cfc4b33d42e8ef5aab3a",
+      "size": 90
     },
     {
       "path": "certificates/cert_c1954f6d2e7f4a58934a878774892d42.json",
-      "sha256": "b354bce5ae2169d383875c16efb69d150a9da06cbb496e25b3e937a19cf265f0",
-      "size": 572
+      "sha256": "25fc20f7e9b2080807349d6e2efdfb561d1cab4d12589dc5b0866e24b2507ef8",
+      "size": 591
     },
     {
       "path": "certificates/cert_c1954f6d2e7f4a58934a878774892d42.sig",
-      "sha256": "e01a632272b369ecb233ca5ddf5fcb364f0290b542855009e0fc6b44082f20a8",
-      "size": 89
+      "sha256": "67ce8021d9699d2649c1b973a14f49661c89dbe57a93f8fb57f4d89c36635d31",
+      "size": 90
     },
     {
       "path": "certificates/cert_c240981952797563babdcdc959e7f4fb.json",
-      "sha256": "d5af7a6b07b6dc7c34713886cb2d4d33c5d55021b62eb02ba17ac5b9586578f3",
-      "size": 580
+      "sha256": "24220fb411c7305ca5be3a8cbb415d505725f6a29d3e369af7e5dd47be30df4b",
+      "size": 599
     },
     {
       "path": "certificates/cert_c240981952797563babdcdc959e7f4fb.sig",
-      "sha256": "001a3dd0f912c2498e6334e01f6e8432da4a6a13cab13ff7852b7e65951a7ee9",
-      "size": 89
+      "sha256": "854932d2f258b6bc9d7bb8d00b2d2f270a79a19fc012c472f4c31dfc342bf6f4",
+      "size": 90
     },
     {
       "path": "certificates/cert_d7655b60f5de5d9d011175c81db374f6.json",
-      "sha256": "57ec9437fda3da671f2686480b9a93597a5378ce13be9ac4fdcf7f9f615cbef0",
-      "size": 573
+      "sha256": "ecb18d3bd61bfc8ca7e9e82d30ea4b992a5f8b6f50dfae3afffa622a6ec6fdfd",
+      "size": 592
     },
     {
       "path": "certificates/cert_d7655b60f5de5d9d011175c81db374f6.sig",
-      "sha256": "dc91524969f5f668d359cbb86f23500dc422ff3f07a819f29de8bea594f6976b",
-      "size": 89
+      "sha256": "db7621c533c2d65caac37f542b8d512affdec7b946057a1c4e285bb385a115e6",
+      "size": 90
     },
     {
       "path": "certificates/cert_db71fb64d9549ef79b4d03636a17972d.json",
-      "sha256": "e99d898603fed7e08a0c60cf0d411875ef926a25282c7bf14c6191345da4fae0",
-      "size": 582
+      "sha256": "f4e310f945d9a3abb3a8013d8d4d1cdeff928a12d17a1385deee01358342b436",
+      "size": 601
     },
     {
       "path": "certificates/cert_db71fb64d9549ef79b4d03636a17972d.sig",
-      "sha256": "7e163a650bb38b499dcb0df176338e25c1e2422c6b1f700525f3d3b314627fa2",
-      "size": 89
+      "sha256": "e9dc8d10b9f37f694b09815138c5cbe6b3d575924f9050353ce856474d270931",
+      "size": 90
     },
     {
       "path": "certificates/cert_ddab76ce61e3b07ef827219022b2d6b5.json",
-      "sha256": "6646dace32f9146b2cdc9a38131b255b6ffb2066fee7438cb56082cc25debf64",
-      "size": 572
+      "sha256": "31b4b93c9d8d28d0ccb65ebeb1107ade08e80538637a5ae2aa87c4518bfab6f2",
+      "size": 591
     },
     {
       "path": "certificates/cert_ddab76ce61e3b07ef827219022b2d6b5.sig",
-      "sha256": "157c25a6e2397e1d86ad25d3c9a7f7626feb2719219506c56b0507f20b316a6c",
-      "size": 89
+      "sha256": "334fb3eccb892c729c3f5ef32a38240a30121f5b831606f8355402b53ab0ee9a",
+      "size": 90
     },
     {
       "path": "certificates/cert_eb174f226e5fcec700f435000b5d0b1f.json",
-      "sha256": "ccaab33dd631629334d56de56a467e41e44bff2938294a1d16014899244bbb49",
-      "size": 585
+      "sha256": "d2ad999287d630453f63811274ddb915d8b55fd0bb4dda0ab12413c6bc9deb5a",
+      "size": 604
     },
     {
       "path": "certificates/cert_eb174f226e5fcec700f435000b5d0b1f.sig",
-      "sha256": "ba80326109c86361267018eeaf99be0f0040551a4986db22a5d99d180d6372b1",
-      "size": 89
+      "sha256": "3c9df4b8b39af718432fa0a631cdc39396de79c2b5cf1675553e08676a04777c",
+      "size": 90
     },
     {
       "path": "certificates/cert_f20e51fdc51c62480a44a4e6d90ebdfd.json",
-      "sha256": "7a5daec919388ced63cfc9a6dd6b98865f5f2d54345c299916f7b690cf62ecf1",
-      "size": 574
+      "sha256": "f4a8bf2b2e3fd3dbb26b3f44dd0a373528f8a33bbfbe2572b414eeb11696409b",
+      "size": 593
     },
     {
       "path": "certificates/cert_f20e51fdc51c62480a44a4e6d90ebdfd.sig",
-      "sha256": "662e8c6425fd24d803123b8508cb2579b5246a45840b760f1c8023b091b6304a",
-      "size": 89
+      "sha256": "b1dc3f2f65af2d0a8b7a09a79148d82d2303a385b064a04577905b51dbb2ebbf",
+      "size": 90
     },
     {
       "path": "certificates/cert_f34627bdfe0b588ec69f99927f9e66cf.json",
-      "sha256": "b48bec72faff88804cf851b10160521cad970760cb1eb4aa0904b702a9c61a37",
-      "size": 606
+      "sha256": "f2a4ab4434b3bdc24b3c79e288e5c30cc504e8dcc751013d188b66c5005acd14",
+      "size": 625
     },
     {
       "path": "certificates/cert_f34627bdfe0b588ec69f99927f9e66cf.sig",
-      "sha256": "9de7c68343d60a5754ed00841a7251ef095432d794aa81681d9a49a536b7054b",
-      "size": 89
+      "sha256": "a01a906e4fc042b7f7df2b4bde25788c026deeccf09dd01ea91466cfb9050356",
+      "size": 90
     },
     {
       "path": "certificates/cert_fa639551c1f3d277d54c6e42dfdc5fe6.json",
-      "sha256": "5819f099c44dbfa81fbc92f13dc028a853820a8f4a74f6e316e166057eb78667",
-      "size": 582
+      "sha256": "7cf1121a6280db4593f5f03f7f1347e7f7de7a51358fbaf519fa34fbaba0b9f8",
+      "size": 601
     },
     {
       "path": "certificates/cert_fa639551c1f3d277d54c6e42dfdc5fe6.sig",
-      "sha256": "2c482aa5092a6ae1416f1720eab6fcc5b0ffb4b212e4f83c438682c39a0521d1",
-      "size": 89
+      "sha256": "382bd97fe9a57a2c12c99cea89368398e8d1f7354b14d2c013aa3f5187577128",
+      "size": 90
     },
     {
       "path": "icon-packs/com.dodecadev.powered-steel/manifest.json",
-      "sha256": "e81c2287f9c1fcd98c829ec2f98a2e394c333c41ea917992216230aa4a449f98",
-      "size": 642
+      "sha256": "7ff50f0b16920b16ab2ea75a22e19b9b2ddde58190dcbbf27ab2fcdc7b01dbb7",
+      "size": 667
     },
     {
       "path": "icon-packs/com.dodecadev.powered-steel/versions/2.0.0/changelog.md",
-      "sha256": "f5cc23e67a96d7f2e72b13e908062727f42ad0964a74005433ac3bdd3c2f0f6b",
-      "size": 642
+      "sha256": "590e2b8a72c2937316a3da5e01ed70bfad0f364503d0c8aec7823a5ad26535bf",
+      "size": 650
     },
     {
       "path": "icon-packs/com.dodecadev.powered-steel/versions/2.0.0/description.md",
-      "sha256": "4000649e21773418caf9bbdad95439bdc459afd6af34de546e93234dea722660",
-      "size": 57
+      "sha256": "2bf702a6bd9beec26668582bd2c9024c39e475b9ae00ba0cba42857df2e4bd17",
+      "size": 58
     },
     {
       "path": "icon-packs/com.dodecadev.powered-steel/versions/2.0.0/manifest.json",
-      "sha256": "91f448b9aa4f6b821a6d6a3562fe1044463c9136b9ca9aa2ff5f4e1f1df625ed",
-      "size": 1441
-    },
-    {
-      "path": "icon-packs/com.fire.black-gold-luxury/manifest.json",
-      "sha256": "3f96c735fa989d4ad393547cbd8e768b744dae317a8118fe49d01751fec95e91",
-      "size": 694
-    },
-    {
-      "path": "icon-packs/com.fire.black-gold-luxury/versions/1.0.0/changelog.md",
-      "sha256": "ac3d8a5c0190be87645529024369f77c4a4ab0bbfb4d58fe10e41e96d441626a",
-      "size": 102
-    },
-    {
-      "path": "icon-packs/com.fire.black-gold-luxury/versions/1.0.0/description.md",
-      "sha256": "a05c806d69fe54e45f419b28c15628ca1dd5a0f0a5085c0e32891a87de061084",
-      "size": 328
-    },
-    {
-      "path": "icon-packs/com.fire.black-gold-luxury/versions/1.0.0/manifest.json",
-      "sha256": "e56cfba5a318c56ce1d23113c56217fd130272b47c9d90dd3ffc9ebb40d69a3b",
-      "size": 1087
+      "sha256": "2851d68825fc695fb5c59fc17cff1f1d2e11614b1669dfe0af56baca4be16eec",
+      "size": 1379
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/manifest.json",
-      "sha256": "892ce52a7592f23ea4655f32a1f59d7f63ac12fdab898d8be669f532e7a8982d",
-      "size": 521
+      "sha256": "5faee57b24c0a59815424b2519eea1559636917d4ce5ad75d13c2f7b4c760954",
+      "size": 541
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/changelog.md",
-      "sha256": "06111c6797d5e5932b792d0c3afdf13bc912ba44af806058bbca4770d8915305",
-      "size": 5
+      "sha256": "84e877629d5d2f264626f2bcff8db3175915d47639474e667882e481ecbcc220",
+      "size": 6
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/description.md",
-      "sha256": "08c587341aa939990d3d01dd78e04a65d7556ebade9e60f04d425223c2ed9335",
-      "size": 198
+      "sha256": "13bdb4091e762fba7fb1165ca3ed24cd7905f850ea0cb5ca1d1826bad1b798c8",
+      "size": 199
     },
     {
       "path": "icon-packs/com.simplyjames.mdi-icons/versions/1.0.0/manifest.json",
-      "sha256": "e05c463455abb38ce0fe5ee28a465e11bd36f9d9167e925c2d01ca6db4fb536f",
-      "size": 732
+      "sha256": "336ab871fb8c889cd6ee023560eb6a6ca82fe3fee8c3369c8d481da49af693da",
+      "size": 728
     },
     {
       "path": "icon-packs/com.suchbyte.colorful-generic-icons/manifest.json",
-      "sha256": "280562650b9ed71923b61487b308fd1de6b0f3cfa3c13f9d468d132c7b72d4fd",
-      "size": 397
+      "sha256": "07826f40348cb55e67e80f65d3026d9e1a608077b72348e19f83d13155f574b9",
+      "size": 409
     },
     {
       "path": "icon-packs/com.suchbyte.colorful-generic-icons/versions/1.0.0/changelog.md",
-      "sha256": "d5d7b8c279241191ba8e6967dfdefe1e1df5a56afd97e4d452266ac47a778983",
-      "size": 18
+      "sha256": "cb0a9bd885fb5b38c922509044216147c1d71dff640163636ab2c1ee711a0776",
+      "size": 19
     },
     {
       "path": "icon-packs/com.suchbyte.colorful-generic-icons/versions/1.0.0/description.md",
-      "sha256": "ef7cf558425b75a820d0c0f62962bd54024c49582d566caa6d689ea39a823030",
-      "size": 40
+      "sha256": "5020e5b41b0c37d2ed87ba40ca3bd9e4ba77f738f9620ac10ff8a703243b1b83",
+      "size": 41
     },
     {
       "path": "icon-packs/com.suchbyte.colorful-generic-icons/versions/1.0.0/manifest.json",
-      "sha256": "b2096af021824b71e42daf864a65a80f0fa69f08afabdb077e636e1bb31dddf8",
-      "size": 1121
+      "sha256": "7edc1666ebf199c680165e82ee0318495ad60e5477de97982a0ae2d26c59084e",
+      "size": 1079
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-black/manifest.json",
-      "sha256": "a5b6f67c2a65afd97f07f4473cc765355a38ad802ad94add0bf0eafa4cc01647",
-      "size": 714
+      "sha256": "ede99fa8b33e00e2f6cfbdc8d9e6ab50cd3d3fd243d77c4ce6a69d36903eaa51",
+      "size": 741
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-black/versions/1.0.0/changelog.md",
-      "sha256": "35d87934357220c8fb7060e0155d45a2b404514db3f71580071aae32f2fa2b5c",
-      "size": 13
+      "sha256": "5acd6243c071204aebc494cd0f03bc259067710ff8192fdca2df1fae1b4c7592",
+      "size": 14
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-black/versions/1.0.0/description.md",
-      "sha256": "573f300b741453db714d03f4710aec0fa9beaa66e0918221f8f33cb0dee3bf3b",
-      "size": 267
+      "sha256": "231164378fdd205541c9f89a317fa31f15ec993d1722e0648c364bb6452ed8c8",
+      "size": 272
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-black/versions/1.0.0/manifest.json",
-      "sha256": "682e9565ade692deb5a562c6a9b2fdb8163f01d3036c05afa7d2e284886c8077",
-      "size": 1162
+      "sha256": "46db1e6f1c760b315315142b9a70666688a43707a084d8e97223b84dcf51a9d7",
+      "size": 1110
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-white/manifest.json",
-      "sha256": "277bcaba71b9ed0c396358ed442c997ef585abc20c7848bdabba735138ddc72f",
-      "size": 724
+      "sha256": "2196cdd95385667966e42fc80e3888cdd7dd0873ad40d3d740dea2eb0ba81fad",
+      "size": 751
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-white/versions/1.0.0/changelog.md",
-      "sha256": "35d87934357220c8fb7060e0155d45a2b404514db3f71580071aae32f2fa2b5c",
-      "size": 13
+      "sha256": "5acd6243c071204aebc494cd0f03bc259067710ff8192fdca2df1fae1b4c7592",
+      "size": 14
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-white/versions/1.0.0/description.md",
-      "sha256": "573f300b741453db714d03f4710aec0fa9beaa66e0918221f8f33cb0dee3bf3b",
-      "size": 267
+      "sha256": "231164378fdd205541c9f89a317fa31f15ec993d1722e0648c364bb6452ed8c8",
+      "size": 272
     },
     {
       "path": "icon-packs/exe.radioactive.simple-hand-drawn-icons-white/versions/1.0.0/manifest.json",
-      "sha256": "674d55e2cb7413dd3a9ea86115ad3097bef10c18b73b88465fb29a8e0f390ad9",
-      "size": 1161
+      "sha256": "c99f9f3628c3767a5e3025440ec5b80ee0ca88a96dbc17f73042260bda885296",
+      "size": 1109
     },
     {
       "path": "index.json",
-      "sha256": "f5f4a5a8b480ed62dddb950b6d8d4224f0ddb30fc94660fb6c866cb21f367ab8",
-      "size": 1969
+      "sha256": "d81351ecbd7e444a5ebea2a635e59eef7d317db6ab3bb7c0adc1ded22c4dba80",
+      "size": 1935
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/manifest.json",
-      "sha256": "423c7b10507e4f5d229a79953de9deed14516896f887ac3f5f42b4d0edb29211",
-      "size": 752
+      "sha256": "42bd575c7bc128b132ce4640bc9794909fed9849fb90106c7b745ffb149bb8b7",
+      "size": 782
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/versions/2.0.0/changelog.md",
@@ -446,88 +426,48 @@
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/versions/2.0.0/dependencies.json",
-      "sha256": "6112ed5ec93e56c8dfc1d2ec2615b6b3b2ab8be536b256dde748fff60be8e14d",
-      "size": 2243
+      "sha256": "f31af6a5de57e4ca7182c063354c0690c4895fed8d3bc6f4f820fe6a788007f1",
+      "size": 2331
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/versions/2.0.0/description.md",
-      "sha256": "fabcc83de1b0d300c94791ecb7c9e468b85c39f59f8e6ad778591538a677ae05",
-      "size": 8780
+      "sha256": "f9e62cfe2a6194a1a10e8cf6b3a27a75c3439b50f01a80f6472df398d3468f87",
+      "size": 8956
     },
     {
       "path": "plugins/app.counttogether.counttogether-macro-deck-plugin/versions/2.0.0/manifest.json",
-      "sha256": "fcf7163f1e4b7b0636c8acd9c9f29d9f09904c1e9810e76a5872ca3e3781f3d7",
-      "size": 1266
+      "sha256": "f08deca2c7b362b8fc4ada881308fa0bd86464c1e46965c03f74c8b0d2a2cf3a",
+      "size": 1216
     },
     {
       "path": "plugins/com.amireux999000.netease-cloud-pilot/manifest.json",
-      "sha256": "1679be73dd40fe792fddca06a3a18d852aa7b7ba7c49b09425382d7ea5b39f65",
-      "size": 866
+      "sha256": "ff01ca4d0c528494452a53456670bae91d1a54450ee5569e7543591ceced56a1",
+      "size": 890
     },
     {
       "path": "plugins/com.amireux999000.netease-cloud-pilot/versions/1.0.1/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
+      "sha256": "7205a6fbae8ed83f07cca0a4e907a7729eb18f287af39428a77ce463b11dc181",
+      "size": 47
     },
     {
       "path": "plugins/com.amireux999000.netease-cloud-pilot/versions/1.0.1/dependencies.json",
-      "sha256": "44337c9beec9a7bbd29d2e3f29f082fea5d9004c7aa072f3f2a452707b9823bb",
-      "size": 1882
+      "sha256": "7d1ec8518a5fb4da1fa313926ca7020abf6d42869020dcdba634a0dc680c312c",
+      "size": 1955
     },
     {
       "path": "plugins/com.amireux999000.netease-cloud-pilot/versions/1.0.1/description.md",
-      "sha256": "19b301ffa61770fc8df3080adebda595aa62b2ce03682850810d3e181a08d6b8",
-      "size": 9135
+      "sha256": "d3cd71b12256373ab599980865b1c451469b7aa72ac362161766784a11ad25e1",
+      "size": 9304
     },
     {
       "path": "plugins/com.amireux999000.netease-cloud-pilot/versions/1.0.1/manifest.json",
-      "sha256": "aaf0b910c7971df8aa8ee0afbadd1d795fe6113a91e4570a116ffbd1faa0426c",
-      "size": 1223
+      "sha256": "d41c476dc69e8db3ec454033aeebbef2d4c01dcc2af247b379731e01afcf9062",
+      "size": 1180
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/manifest.json",
-      "sha256": "5b8fdacc1f4c33011eb30447c7080e773448f47b2eeb788f923936462c3849c4",
-      "size": 760
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.1/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.1/dependencies.json",
-      "sha256": "4987a8ed7852e673de5036957a36fd503a78baa63f49f1a37f40dfc0c60583e7",
-      "size": 1862
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.1/description.md",
-      "sha256": "a22299215df4645d468ff7d636493719f822cee5fe361bf061bb7209a2f6c6b9",
-      "size": 5265
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.1/manifest.json",
-      "sha256": "8d7d798c7c85c9202d4c80c13e0f212eecdbe24ec128d2b430ff422451e2a6b4",
-      "size": 1517
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.3/changelog.md",
-      "sha256": "9eae54eef33f5c76e0a536224f7d0d78796993c92e2b50628948e13109088fbd",
-      "size": 202
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.3/dependencies.json",
-      "sha256": "bf9cf08342279b215216cce23660ed46b9753925e85bba2bb066b7a2ca809c9c",
-      "size": 1862
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.3/description.md",
-      "sha256": "f75a544bffd73eda52714385ae76fa2447ae27ba81a8a0b14802f0fdd22bc2b5",
-      "size": 5991
-    },
-    {
-      "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.3/manifest.json",
-      "sha256": "0e8c90a7035b7897755f2b3926cfff577659698de7c782883053fc66e735c9d6",
-      "size": 1517
+      "sha256": "f9d394e9c362ada668f40f91065090b6ab2c2097b415ce27ef28333888ba91af",
+      "size": 792
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.4/changelog.md",
@@ -536,43 +476,23 @@
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.4/dependencies.json",
-      "sha256": "773186fdd7e1e40e85c6f36dd81d2a11989607a50c2a71be08d86ab28f52d527",
-      "size": 1862
+      "sha256": "e3a26f7fc5593cb5651800ebafa157058ac3f81791a2384bf17376f1ae7b022c",
+      "size": 1935
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.4/description.md",
-      "sha256": "aa1e9924323e35c9b4e4e9f0ee20a03fef3161323c8c1bd9e9276797e1aa0ee6",
-      "size": 6639
+      "sha256": "dc0722988eb7bf8d0c1e66b5edde8928cf6d7a5eb82b011069caa5d8db3fc37a",
+      "size": 6774
     },
     {
       "path": "plugins/com.cjhackeryt.hwinfodeck/versions/1.0.4/manifest.json",
-      "sha256": "1e60217f969b888b0d7f9a55e2e03e38148517d53c7ccd47a436d80cec7179b0",
-      "size": 1518
+      "sha256": "87aa92aa052e4a4271b47863f19bd689d0a65f3e9afbe7eb8054144ce55d0cfe",
+      "size": 1462
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/manifest.json",
-      "sha256": "f9487637f077cd6804fc1a8bd343934b6a3ae80ba3566c5cc93312b744a4a94d",
-      "size": 819
-    },
-    {
-      "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.3/changelog.md",
-      "sha256": "0e7d458cb9cbf511c2cbb524a9f8eaea7c9318f65949a6a0926fe88cc1740347",
-      "size": 46
-    },
-    {
-      "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.3/dependencies.json",
-      "sha256": "722798e99ec151abafff87fc1614770dc97fd0458e8849cf398ebbc4cb590bfc",
-      "size": 1678
-    },
-    {
-      "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.3/description.md",
-      "sha256": "58e8ef1d8a078a44df72ad298b8c8cb4d98a791cce00c9b30dbb948d2054af98",
-      "size": 12622
-    },
-    {
-      "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.3/manifest.json",
-      "sha256": "7174c3b3b4ee59d64c444d5b406e4cdc16c9c16ff6622ab9dbaa3e90ca21e534",
-      "size": 832
+      "sha256": "cf48af26abff71fa386699bd711e17ef9f9d0ffb9588cad4f8782b0a7e80786d",
+      "size": 848
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.4/changelog.md",
@@ -581,43 +501,23 @@
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.4/dependencies.json",
-      "sha256": "f206d149381e6134121888ff0114704b875b6b08927b14fb171ae7ffe7718349",
-      "size": 1678
+      "sha256": "4102fae72afbda3921278e436e594bdb1c47c60b31f2875617ddf0a81c63f399",
+      "size": 1747
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.4/description.md",
-      "sha256": "cc7f54b6440697b8de44ff79fee5a84d7a47cf619bb48f94830bbfa81dba9e4a",
-      "size": 12931
+      "sha256": "0a8d31072672304a111975a4a7b431a65e91daed083071ffb63d2300105ef5fa",
+      "size": 13175
     },
     {
       "path": "plugins/com.cjhackeryt.screenxdeck/versions/1.0.4/manifest.json",
-      "sha256": "dc83e945d1ca83262f6c422e31e5c4f63811fd2bf6924d6dd44ad89937ccdaec",
-      "size": 2213
+      "sha256": "7b7ca4bb11f8da965374b3125a64f8b721ccc4e66976b791375b36a9400445c4",
+      "size": 2106
     },
     {
       "path": "plugins/com.cjhackeryt.soundbox/manifest.json",
-      "sha256": "1069532b7fed9223db3b1a614437f346454f3473b4ddb6c04587cd5656e129ab",
-      "size": 919
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/0.1.5/changelog.md",
-      "sha256": "6af5d3f61b06e401a50b1a4f4dc8cc55fb46a365b62f324ce69042b63b84c602",
-      "size": 76
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/0.1.5/dependencies.json",
-      "sha256": "3ebd72c6dd7b7fa5faa3f694014caa284b71e1d7fa5a7bb5f30439fc58bc3429",
-      "size": 2454
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/0.1.5/description.md",
-      "sha256": "cb38923c73c119f637c9fe1f71f60f2f170f22597f4f964d75978141c86c828b",
-      "size": 4890
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/0.1.5/manifest.json",
-      "sha256": "95435cd327a4c860c6f67a70446939d985db24da1d7428bf73bd90f9424998cb",
-      "size": 1168
+      "sha256": "971300d5b8c20b5377b56f7ab080361c498624fee55e04b6579c5ba4a048f2ce",
+      "size": 952
     },
     {
       "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.10/changelog.md",
@@ -626,123 +526,23 @@
     },
     {
       "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.10/dependencies.json",
-      "sha256": "2a8bd616441efdffe17204436f4565905208b2997091606c0477a60c5f35d513",
-      "size": 2454
+      "sha256": "d39a1e83b06d461e91716b1689b0eccced123261db88b4043d0403be32636932",
+      "size": 2556
     },
     {
       "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.10/description.md",
-      "sha256": "96a1c6f506bc4b95bd59f2405a7ba55d01fd278b7a9eb235cf5a0c5691157035",
-      "size": 9460
+      "sha256": "47752bbdfd9f71acb5b6f91e3d2ad81bff074d59193868cb29c9a8da46a4b607",
+      "size": 9644
     },
     {
       "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.10/manifest.json",
-      "sha256": "198385a284ae40739ef0ae11897107f28bf81c20fa0d528a117b88fbfeb290b7",
-      "size": 1171
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.7/changelog.md",
-      "sha256": "ab578d42d89b9107fc0220645448aee91e3a068777840e1c13756be64d059dc7",
-      "size": 650
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.7/dependencies.json",
-      "sha256": "7ba26ac74dcb89b6073bc5d05972bb9f9f7c42ce64efe59434d6a42762c63b9e",
-      "size": 2454
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.7/description.md",
-      "sha256": "a59cb3ed574f66c7f2736c585a46ebabc748345c092a438c026286e80f3e2420",
-      "size": 7590
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.7/manifest.json",
-      "sha256": "f2af25fd2e4bc89747fba4606b0488f93914e0a09d97ab9c9b747db8889f71df",
-      "size": 1168
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.8/changelog.md",
-      "sha256": "6cdb60b883cab5652c4c8138d508cfef444a47876a8b6fb0708b258c1a82bb4d",
-      "size": 328
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.8/dependencies.json",
-      "sha256": "7ba26ac74dcb89b6073bc5d05972bb9f9f7c42ce64efe59434d6a42762c63b9e",
-      "size": 2454
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.8/description.md",
-      "sha256": "2654e5bf0bde8ca08121788a1d92c949c7b1e4f2d564deaef8c0b14fbb805644",
-      "size": 8713
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.8/manifest.json",
-      "sha256": "1352cc09c7d87caa14828fe1513893f114711b352421efbdf8105d157666fee9",
-      "size": 1171
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.9/changelog.md",
-      "sha256": "f5170a20ac8be957ab1d239207edd86afc53f6970b7c7bf70063046ee9686c47",
-      "size": 38
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.9/dependencies.json",
-      "sha256": "b46a4b39df0495164ede94f6f02169f1604c6e7b0c9478b36fce111230de5b97",
-      "size": 2454
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.9/description.md",
-      "sha256": "1a2c4d5fdd5e14c76ecf7eb4fbc6d92f2f4a6bbe02165c5afb941f7846ab314c",
-      "size": 8713
-    },
-    {
-      "path": "plugins/com.cjhackeryt.soundbox/versions/1.0.9/manifest.json",
-      "sha256": "25ee8afcdef43c60990ead028a1b4ca15ec2d40c98d2de0434aadca24f290039",
-      "size": 1167
+      "sha256": "120c29c425b8c032571c471841f452af0bfdf0df6fff51434d9674125acf70da",
+      "size": 1143
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/manifest.json",
-      "sha256": "11c2686833827aefffd555309ab2fad5c65f747a6d53119e6b4cff1b7fe4b07e",
-      "size": 856
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/1.0.3/changelog.md",
-      "sha256": "501fb18da882411528f8c69727a7c666dae64c52f1e0febc3fb355931935a7a2",
-      "size": 54
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/1.0.3/dependencies.json",
-      "sha256": "bf9cf08342279b215216cce23660ed46b9753925e85bba2bb066b7a2ca809c9c",
-      "size": 1862
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/1.0.3/description.md",
-      "sha256": "23c0d388e04da5b125d49954501c6b6a639154d00ed1ae802d4a0b08d12214d8",
-      "size": 2052
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/1.0.3/manifest.json",
-      "sha256": "6221a67b7cb5b1b0e1c7a1db11f05db27c3cd0389a9f4d134a0d227ac666fcbb",
-      "size": 1187
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.4/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.4/dependencies.json",
-      "sha256": "bf9cf08342279b215216cce23660ed46b9753925e85bba2bb066b7a2ca809c9c",
-      "size": 1862
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.4/description.md",
-      "sha256": "f6b205ed2b5acf99144e5984f29c3f6d781bcd0bc311fbf6aa2302f7618288a7",
-      "size": 2189
-    },
-    {
-      "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.4/manifest.json",
-      "sha256": "ca9d72d801019a510096c983b9ee36aba16d76d7fdb78b621be8c62601850500",
-      "size": 1188
+      "sha256": "bcdcbe0f46e81ac61558b3f7d62a17a065db80ba725c21296c2ed7bd3e56452c",
+      "size": 891
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.5/changelog.md",
@@ -751,438 +551,258 @@
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.5/dependencies.json",
-      "sha256": "bf9cf08342279b215216cce23660ed46b9753925e85bba2bb066b7a2ca809c9c",
-      "size": 1862
+      "sha256": "c124fc6e512e04b03a4ee62437ed48714e210b08d12904237da70e82a00ea513",
+      "size": 1935
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.5/description.md",
-      "sha256": "f6b205ed2b5acf99144e5984f29c3f6d781bcd0bc311fbf6aa2302f7618288a7",
-      "size": 2189
+      "sha256": "aeb45d2494a64008c62e9f9ac55e8e35ea4c22a580f2fed4233f030ab8847de8",
+      "size": 2239
     },
     {
       "path": "plugins/com.cjhackeryt.spicetifydeck/versions/2.0.5/manifest.json",
-      "sha256": "29bf2455529177e8d8614bdceb2315f80ee7d31e3112ff46805b486d9070bb5d",
-      "size": 1188
+      "sha256": "4a929ee322c69396f09e5ffe1665c37a1bdc699fc60b7322fe0271f274cd0028",
+      "size": 1154
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/manifest.json",
-      "sha256": "2d11715914196f57bdc68d77c388c5c32a1ee2b83c87b3a90e912fa00f5333eb",
-      "size": 726
-    },
-    {
-      "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.15/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
-    },
-    {
-      "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.15/dependencies.json",
-      "sha256": "3225db258275a9131119c725f13add8632e52a899c5dc21ef9c585b71c0c4582",
-      "size": 1724
-    },
-    {
-      "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.15/description.md",
-      "sha256": "7bd4d998d19fb1d075df5319dbfceabbb46ca6105c681ac1fae73f69fc081d78",
-      "size": 8400
-    },
-    {
-      "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.15/manifest.json",
-      "sha256": "a9a660090f87968d1971b34e4f0bd8692a43a4c15703024aff1b582fe8d41991",
-      "size": 1899
+      "sha256": "f9763002582c200c3dab0f87d2629e5c5fb56c2bab3d70b439b5e95a4d3370cc",
+      "size": 753
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.18/changelog.md",
-      "sha256": "404af4a39d5ebc46ce8c11f37250de7f7b60c5245a6541007d0a02c1647cc0cc",
-      "size": 719
+      "sha256": "fbd977c4854e895fac13a086f706d6c2bf490eca41d72c70d11db913678c4581",
+      "size": 742
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.18/dependencies.json",
-      "sha256": "3225db258275a9131119c725f13add8632e52a899c5dc21ef9c585b71c0c4582",
-      "size": 1724
+      "sha256": "931e048091f33a736b484e34803f9c811536f6fd2706f61dad0f4b44b52c68f2",
+      "size": 1794
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.18/description.md",
-      "sha256": "c3c10c0415ad81fc7cd3d6aa9bfc00acf0fe10824618ee7c7defb582e3777cb7",
-      "size": 8422
+      "sha256": "c9c79738796afd0994df5366eb1350671b51491245b72c4665c6c4db989f904d",
+      "size": 8605
     },
     {
       "path": "plugins/com.cjhackeryt.steelseriessonar/versions/1.0.18/manifest.json",
-      "sha256": "83a66af49474af47e19f86ac8f69ed2326b45daa359c625fbeda5bce9597d0c8",
-      "size": 1899
+      "sha256": "736fd82530e70ffcc2c05721f4873d720f3eeb9d59230215b44ff8e798716541",
+      "size": 1815
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/manifest.json",
-      "sha256": "a26614d123ce909fb775d1f909743d39f86d4292a6f75ac0d12aafcbaea8ff00",
-      "size": 740
+      "sha256": "f40f012e4fcae03e01bad7f4efe4e24e2eb5b5788711a86f18f94dbef964a434",
+      "size": 768
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/versions/1.0.0/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
+      "sha256": "7205a6fbae8ed83f07cca0a4e907a7729eb18f287af39428a77ce463b11dc181",
+      "size": 47
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/versions/1.0.0/dependencies.json",
-      "sha256": "2a09e4bc998fdd9952619e919c21ca0d0cc4df9adee19295726c14f6765165a8",
-      "size": 2454
+      "sha256": "4f97e0e930df6fbab221e9cf356b64d34bd471f70232ae64d129bfcff98ef5a8",
+      "size": 2556
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/versions/1.0.0/description.md",
-      "sha256": "418e0fb1286fb04e1340b27cd1712d10c4e6a03b35242ab1d96f5e5d81cc5c9a",
-      "size": 9614
+      "sha256": "28baf1cc343ff1a85f032815eefd53533dfff106a75f8afbce949f819e1ae3f3",
+      "size": 9864
     },
     {
       "path": "plugins/com.diegofdezab.volume-mixer/versions/1.0.0/manifest.json",
-      "sha256": "f12d7de21dea3eeb8535ece453f2cfee12487fed31b852aec9e2e001ab72c990",
-      "size": 1180
-    },
-    {
-      "path": "plugins/com.dodecadev.gpu-z/manifest.json",
-      "sha256": "a78ec7a7a83b7c17b6203ace38f79d338f0ae7b5a87b9b7289c300d5ebcd6239",
-      "size": 772
-    },
-    {
-      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/changelog.md",
-      "sha256": "9aad3f6578b0910ff6c09805949813c15f5f10e1b67fb1fff0dfda65b839f710",
-      "size": 27
-    },
-    {
-      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/dependencies.json",
-      "sha256": "0b224134a640e006c0e8c9f432241353cc1b5e520b1650ef8643d7a5038fa611",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/description.md",
-      "sha256": "d3e0ecd4bb263abed95cab814d76919f777bbf07be7dde561a7ab3ad2b9ccc10",
-      "size": 4257
-    },
-    {
-      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/manifest.json",
-      "sha256": "1387ecf8b3511f3357418520487ad5782644bd5537434b93ecdf5b0bc7dfc5f7",
+      "sha256": "3bbc530f71f2a68ac06b8bb03b6828d51c512f8fb694b658a504c4270c7de351",
       "size": 1151
     },
     {
+      "path": "plugins/com.dodecadev.gpu-z/manifest.json",
+      "sha256": "acb320953994989ab5aa7682abb82dfef73f0216de49e75edc26f6fe2cd9e21f",
+      "size": 805
+    },
+    {
+      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/changelog.md",
+      "sha256": "0b6d5503408b4c66f64225dfcd003e9857df6dca9bfa0a41dc0e70241cc9008c",
+      "size": 28
+    },
+    {
+      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/dependencies.json",
+      "sha256": "cf2be858e4b7d2cc1aca52b842cd2bf5a5ea5b5d4a4c256f0f4082171254362e",
+      "size": 1841
+    },
+    {
+      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/description.md",
+      "sha256": "73bd892648bab7329e914586f185cac5cf04ed2adde920b5ef85f9532e869d47",
+      "size": 4356
+    },
+    {
+      "path": "plugins/com.dodecadev.gpu-z/versions/1.0.0/manifest.json",
+      "sha256": "886dbaa0e6980a897232dd24fe7a358437a49215245998906375da521b245c9f",
+      "size": 1126
+    },
+    {
       "path": "plugins/com.dodecadev.philips-hue/manifest.json",
-      "sha256": "239d62da4bd9fe0f5f3cda3745be88f7f6ceea4d72089919a8848ab9d443bd7c",
-      "size": 913
+      "sha256": "d84a7821e08f028e8dabebb29859fce9339cadb745caa31a727cdeb8bd2676bc",
+      "size": 953
     },
     {
       "path": "plugins/com.dodecadev.philips-hue/versions/1.0.0/changelog.md",
-      "sha256": "03b69949967977fa91c5aabfcaa52e3ca7a159cb14347db7e22a69c97f499ac0",
-      "size": 553
+      "sha256": "aae43b06175c97347930c5a70bebfd7eda4bd75a5c421da6b304994b06fa9eb8",
+      "size": 560
     },
     {
       "path": "plugins/com.dodecadev.philips-hue/versions/1.0.0/dependencies.json",
-      "sha256": "f6fee0830986314a6743aa26c98dcf3bfed65e3521ca1fbb6100d0f3e2f841d0",
-      "size": 1765
+      "sha256": "00ca37d348a06e06a81ac3408383207589d52a5c7b2f5bd0344ab764c0dde9b5",
+      "size": 1836
     },
     {
       "path": "plugins/com.dodecadev.philips-hue/versions/1.0.0/description.md",
-      "sha256": "893b8e3de345e743e2192781500b099fcfe07dc02a2c428328a7ab49346f5b94",
-      "size": 3816
+      "sha256": "65d03552059072fd206e7eb28510b4fd1b8e01eaadaf6b8324efe21fb88854ec",
+      "size": 3898
     },
     {
       "path": "plugins/com.dodecadev.philips-hue/versions/1.0.0/manifest.json",
-      "sha256": "c12a250a0a6802a9e5b4f310f1b4ac1ce91fbd521f57d65d5afdf41c180a4204",
-      "size": 2546
+      "sha256": "0c783d98d0a5a28c9687fb9e676b4f45f7370c8e3587b7ea71300be4293007bf",
+      "size": 2415
     },
     {
       "path": "plugins/com.dodecadev.vscode/manifest.json",
-      "sha256": "9d0943fe37c0b02b55364a6ef880db6628683d3ef25e143f4c512f71b310c4d7",
-      "size": 870
+      "sha256": "a5f986986b2cfb8ddb5cb534c705cd498bb62012ddafed43dedb818b1c212ec0",
+      "size": 907
     },
     {
       "path": "plugins/com.dodecadev.vscode/versions/1.0.0/changelog.md",
-      "sha256": "c87f7d93b537ab5bcde810d1c1f87b5be3a135b42c8c71944071b800624e8186",
-      "size": 964
+      "sha256": "9e9c283a823e3ee38f8793e9cdcec1efcbbd380fe9e7e5385a423eb65f03c70a",
+      "size": 973
     },
     {
       "path": "plugins/com.dodecadev.vscode/versions/1.0.0/dependencies.json",
-      "sha256": "9666e816d212bad993c5eb4965a33e649054a5b1f369560a45deaf49c33f1be5",
-      "size": 1765
+      "sha256": "7414aee003d054bc19244a43d1b0d7281f4bb06dbae83b51b347d6ebd139233e",
+      "size": 1836
     },
     {
       "path": "plugins/com.dodecadev.vscode/versions/1.0.0/description.md",
-      "sha256": "6bb6bc412bc1a9e72923ebfa33bfc1a45a67ad67aaa8afa8e4a8e855f5fe110e",
-      "size": 5768
+      "sha256": "9d0aace0aa0faf61559481a00fc72f766e2d144d12fdbe1eba4670ed14fe7ffa",
+      "size": 5864
     },
     {
       "path": "plugins/com.dodecadev.vscode/versions/1.0.0/manifest.json",
-      "sha256": "f821df4779cb50f5f46ee663e1d4267ddda0c5314880644c021163e75fedbc13",
-      "size": 2168
+      "sha256": "dea41291a2ff8dc85205b1688de9fc059937a73f2fdc4e3f774954bc0705ad15",
+      "size": 2067
     },
     {
       "path": "plugins/com.hashashin.fxcommands/manifest.json",
-      "sha256": "cf4b3293b2251de1ed90f4432a8d9edad071b118391f26d79ace2ea4d4323403",
-      "size": 627
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.4/changelog.md",
-      "sha256": "7d59381c3b50073dc21a79620839569703c99bea1043594c4269056799491154",
-      "size": 94
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.4/dependencies.json",
-      "sha256": "722798e99ec151abafff87fc1614770dc97fd0458e8849cf398ebbc4cb590bfc",
-      "size": 1678
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.4/description.md",
-      "sha256": "644a9139ce3a193fb77f1f49e396234fe4b3516eeff7609d19f330902ad10b0b",
-      "size": 732
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.4/manifest.json",
-      "sha256": "2af9e86f21c954c64e2a520bb96e64d4bf00de973ab59a0ddb626325d840facf",
-      "size": 817
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.5/changelog.md",
-      "sha256": "017bb140cf9dafaa33a70cd09126d381e1760667ef7dd16f279c00bf64b50cba",
-      "size": 94
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.5/dependencies.json",
-      "sha256": "722798e99ec151abafff87fc1614770dc97fd0458e8849cf398ebbc4cb590bfc",
-      "size": 1678
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.5/description.md",
-      "sha256": "644a9139ce3a193fb77f1f49e396234fe4b3516eeff7609d19f330902ad10b0b",
-      "size": 732
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.5/manifest.json",
-      "sha256": "c7e4c1f2bb29c52ed95f4b31ea460965af78195d3c916b0d55589cb50f7f1427",
-      "size": 817
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.7/changelog.md",
-      "sha256": "79a140fd3808666c53ddd56abecee1902bbd4fb2e1aa7d8539f7e172a4c80a83",
-      "size": 136
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.7/dependencies.json",
-      "sha256": "e8f25e1b317721908f70b3985dfd731bde42c44cb416958b8375f5783546f26c",
-      "size": 1678
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.7/description.md",
-      "sha256": "4224cbecf79327e33ac0e9678066235e593d795582ac26e0aee3fba4906db367",
-      "size": 1287
-    },
-    {
-      "path": "plugins/com.hashashin.fxcommands/versions/0.2.7/manifest.json",
-      "sha256": "7ef5dd966487e6f227f268a701c3593180eef808b8f771db4e3a064bd74c521c",
-      "size": 818
+      "sha256": "7f01191cd726ba7457a7628ac32235938241267a41c4075fe6adafdfa62733bf",
+      "size": 651
     },
     {
       "path": "plugins/com.hashashin.fxcommands/versions/0.2.8/changelog.md",
-      "sha256": "e47ccb4a98291d0c1e04b3627bef235daa302112a59b2930320f4d384e79cbb7",
-      "size": 225
+      "sha256": "f678004b6173995afd44fc555d62703eb3d9ca4c1f33f1455390c4b5c02a8755",
+      "size": 231
     },
     {
       "path": "plugins/com.hashashin.fxcommands/versions/0.2.8/dependencies.json",
-      "sha256": "e8f25e1b317721908f70b3985dfd731bde42c44cb416958b8375f5783546f26c",
-      "size": 1678
+      "sha256": "55903260e41db18bac489cdf96707c2afb9771939728646a9c170d3765ceff97",
+      "size": 1747
     },
     {
       "path": "plugins/com.hashashin.fxcommands/versions/0.2.8/description.md",
-      "sha256": "4224cbecf79327e33ac0e9678066235e593d795582ac26e0aee3fba4906db367",
-      "size": 1287
+      "sha256": "8ec3c2f23fb73c176af45c32deef228bd614feafaed2ba1ef81ab303dc4aa55d",
+      "size": 1325
     },
     {
       "path": "plugins/com.hashashin.fxcommands/versions/0.2.8/manifest.json",
-      "sha256": "83010517ac081e2b850612015837c208ae26833501f1f190363eda7e6e246cf1",
+      "sha256": "3acf2088a8ecf31f38fed7a0155e2b71ba3123f6c13fba3d01262cfd3268b388",
       "size": 818
     },
     {
       "path": "plugins/com.hashashin.octoprint/manifest.json",
-      "sha256": "a2f0b56eef019336ece508b1580282ab30b6c0c3d541dd8e89746e97ab325006",
-      "size": 675
+      "sha256": "9d435aad0568476d13f19f96b090e7591c9d916b2184b8f5d5cfb01226978ceb",
+      "size": 701
     },
     {
       "path": "plugins/com.hashashin.octoprint/versions/0.1.0/changelog.md",
-      "sha256": "adabddb167c82a878dd30bf064b93beab388a5b5770686cf53dd204e160d8179",
-      "size": 320
+      "sha256": "0fbf649d17bdb8935bdf095b1174e2a8d4b173ee66f64a52f1b993cdd4a19ed3",
+      "size": 326
     },
     {
       "path": "plugins/com.hashashin.octoprint/versions/0.1.0/dependencies.json",
-      "sha256": "f83e76429b0f48fdedf5f633120dd6438a043f7b5474f761ee717b111affcf0a",
-      "size": 1724
+      "sha256": "ceebb0432d8709e13b5f45b7e88da8beff3d9b5dad804d80bdcdfa25d547271a",
+      "size": 1794
     },
     {
       "path": "plugins/com.hashashin.octoprint/versions/0.1.0/description.md",
-      "sha256": "0432f7ce3d7a566d81f48aba9e3932e24613c1f8ef4b6b178c52d23137801574",
-      "size": 3653
+      "sha256": "6dbe1ffea9abd1eec87bb2708b86c4cc299d81bc722dcca337ca7746dd39aa6c",
+      "size": 3726
     },
     {
       "path": "plugins/com.hashashin.octoprint/versions/0.1.0/manifest.json",
-      "sha256": "1c93ca4e5f577330e16efbfaa33b6525439dd24337d52592c11ae6cecbf1ed08",
-      "size": 823
+      "sha256": "d796b895c2a3a79194fc7260dac052eba98d426f38233dc35362a99d2e9f2fb4",
+      "size": 819
     },
     {
       "path": "plugins/com.inariix.mbxhub-plugin/manifest.json",
-      "sha256": "74ddd296410f1b60456b6fa37f185537fd017382d10d0be4399fb5b20f624c45",
-      "size": 689
+      "sha256": "28f7df4c31688e7934136b3d6b942ace601a4ab5ac73bbd32005e3aa7b3ef6df",
+      "size": 715
     },
     {
       "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.12/changelog.md",
-      "sha256": "fb6cb53c84f0ce59bf7d8de7489aef82356f7ac3768d3576d89c9e7dc0f2f4e4",
-      "size": 412
+      "sha256": "252128c1c211acc85eebc6b0b2d95c0b890a97ff2b2a5bbe8c4d40364ded538f",
+      "size": 419
     },
     {
       "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.12/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
+      "sha256": "c4c604b885c4f454192b6d76f0916c56315bfa56d46b669a615b13459ca0e12e",
+      "size": 1841
     },
     {
       "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.12/description.md",
-      "sha256": "20a23a52e0cfa225bde43a333596419475883dd1077a9fd86278161570e20dbb",
-      "size": 2331
+      "sha256": "bd006e5cf4122bc681e91c66a790b23013d1660e33d71fc126327e9de8027c17",
+      "size": 2369
     },
     {
       "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.12/manifest.json",
-      "sha256": "43878dc213cf3764d88c7c230e8ddfb1d42c68af8e65e31e754afb23399963af",
-      "size": 1857
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.5/changelog.md",
-      "sha256": "47d999cf68b4ff60600fbc107c7fa28dfbc8294a4187995ebb648a90ed78cc02",
-      "size": 16
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.5/dependencies.json",
-      "sha256": "229a1a238ac03153358972f70ccf65faedb8e9ae3701c13353bff22ea9002c08",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.5/description.md",
-      "sha256": "5b7de080ca55d14bb3484bc4533ed879c4862f7a72e6f14387d2e89a578235e7",
-      "size": 6147
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.5/manifest.json",
-      "sha256": "bb9b4ae3a53653a98a8660fb9792481de5b937e8d3ccd40fd33109ba70f3d66c",
-      "size": 829
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.7/changelog.md",
-      "sha256": "0ad001c81a6b580abc31c1832845226b8ab9a9fc3f2cbf748f3f859215515c77",
-      "size": 78
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.7/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.7/description.md",
-      "sha256": "99c989bc1b7d13eb8a8b3275e3106abbb60c5df626f911a90caabf338c9d5119",
-      "size": 6232
-    },
-    {
-      "path": "plugins/com.inariix.mbxhub-plugin/versions/0.1.7/manifest.json",
-      "sha256": "fa8c409dae314acdccf836ad696791889adec1fee38183d855d09abd16d7cb80",
-      "size": 1855
+      "sha256": "c2977dd2a3718649c034d8ff45a12d761c21bd1986e98f2f6aff67dcb5e9564a",
+      "size": 1784
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/manifest.json",
-      "sha256": "e8e469c2bc101e35ac4d75a89096018a73f11835ebf86200e730e6f1313f0c08",
-      "size": 869
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.0/changelog.md",
-      "sha256": "9bb5610ee461a9a561e0224e73696cc277830d64e3f4d7c245cc59709051f0bc",
-      "size": 46
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.0/dependencies.json",
-      "sha256": "463ffc9c46499cf84c2f389b12a14f6ada87db047f811548c436fb992541e182",
-      "size": 6863
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.0/description.md",
-      "sha256": "34070af797a1906666769790a0a4c66067dc489fbda2f8cb6cd4bba8972c3862",
-      "size": 15404
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.0/manifest.json",
-      "sha256": "8def53fe40f5ad8bf2637dfc083cad134a55894db23693a925b603d65db0616d",
-      "size": 1926
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.2/changelog.md",
-      "sha256": "d3e2a15e8634b845583e32fa583c1db03537af955004dde46e82022df98e60ce",
-      "size": 22
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.2/dependencies.json",
-      "sha256": "463ffc9c46499cf84c2f389b12a14f6ada87db047f811548c436fb992541e182",
-      "size": 6863
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.2/description.md",
-      "sha256": "35628e5262e0879dccfa49a6103bef1c4af37dbbc8606d09e81c7e76e46215ed",
-      "size": 14936
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.0.2/manifest.json",
-      "sha256": "349d454dc07d0e7b0762d52b504629355a4b65e454f73e4b5f8ad72ec17ab5a2",
-      "size": 1926
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.1.0/changelog.md",
-      "sha256": "c2131d42dc4aa1505cd007df4615cbd3f2e401c5a3621409accda54caa08f985",
-      "size": 1165
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.1.0/dependencies.json",
-      "sha256": "82c829f56d39b1e8f68ea75b6bcb8a80716ddae74e232b9f743325886222d084",
-      "size": 6863
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.1.0/description.md",
-      "sha256": "881e0e02310cfce7c4720acfcacf3cc116c598da077dcac873a6b1e37edc806d",
-      "size": 8160
-    },
-    {
-      "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.1.0/manifest.json",
-      "sha256": "cb32aa801202e989f70220b620142c2e27c3608068b86f5bed703b5b0f7739d4",
-      "size": 2636
+      "sha256": "009f27e0cf19b1062ac08d7d9287f92d4606419850386cd1a19becaf31b94aff",
+      "size": 901
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.2.1/changelog.md",
-      "sha256": "c518a0b6dfc2fcc12d226914c2c3bff56d06dc012678e7435fdbddbc738e514a",
-      "size": 833
+      "sha256": "3225beb93811f106405d8e1bdd0f501fd47c0413696f51457cfbf93520fd9aeb",
+      "size": 850
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.2.1/dependencies.json",
-      "sha256": "1b0d48380d3457b517cf482bbeaed406ab3646a68892a84079bf2c5ae2688a39",
-      "size": 2711
+      "sha256": "8c56081cccac19b8fc0d35be311217c1ad9d84b971a54a130cc19b057cbf8f3c",
+      "size": 2823
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.2.1/description.md",
-      "sha256": "3ce410f60d4ed9aae142a463a14019ab2edf1c62abc7365e0db74cefb950a53c",
-      "size": 10355
+      "sha256": "c480a96419f6945364eccc9798ee37b4f2336e2000b30c695ad3aebd3cfe0781",
+      "size": 10510
     },
     {
       "path": "plugins/com.itaimarom.libre-hardware-monitor/versions/1.2.1/manifest.json",
-      "sha256": "1edf929960733942dcc0c57bbdadd8bedb149f0801deb284cab79c9a7af6394e",
-      "size": 2636
+      "sha256": "20c38e3e4136cb1f99b72dfd9cedb208c57e74e07fe921e8329fe16d6a70eac3",
+      "size": 2494
     },
     {
       "path": "plugins/com.jhnnr.calendar/manifest.json",
-      "sha256": "891137f4c15e253a2a717a36d9ee7b988c42767c6ac77a115552e1f537cc3d4f",
-      "size": 714
+      "sha256": "788c8d54d115f4b450c8e294a5b066f164ef8b3fd780ef42c334c7fbf6f3896d",
+      "size": 741
     },
     {
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/changelog.md",
-      "sha256": "aea6e0aa050d75e9ebde5b1d0f2d2d960470151b1c6dd5eeea9c4a237d99164a",
-      "size": 62
+      "sha256": "bf66cfc780fcb5f107dfb649da92dba29138b64ea729d2f52096ebfb9a33103f",
+      "size": 63
     },
     {
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/dependencies.json",
-      "sha256": "a5c92b1081f324da49d8fde1caacdb546e85cc48907c31a1e820c7c571129d2a",
-      "size": 1770
+      "sha256": "1c72f807c03db545b79fcde124bf14718394c1c6ed5790d6c3a9620341250207",
+      "size": 1841
     },
     {
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/description.md",
@@ -1191,228 +811,188 @@
     },
     {
       "path": "plugins/com.jhnnr.calendar/versions/1.0.0/manifest.json",
-      "sha256": "486c54212e7e2ad8972bc8210c00e262bc6e7ee6eb2621f91a195174f8116b14",
-      "size": 1149
+      "sha256": "ab9aaf45f4be5994509d98804e82894f0a90e39ffeb25e970da9ebd0fbce9a1f",
+      "size": 1125
     },
     {
       "path": "plugins/com.keystonedigital.powertoys/manifest.json",
-      "sha256": "a3ce215aa002e16f801caa34f8ded6c364ecede6fd56d4ed75ef94b4ef732153",
-      "size": 849
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.1/changelog.md",
-      "sha256": "a4d09cbf99d851d9935f78ad6c1caae91128bbfb87f21cb88f7ae8b4c09764d3",
-      "size": 228
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.1/dependencies.json",
-      "sha256": "1616a92429c4247dfca95f905a9a9c466f106d61034866c3a64340da4fafc10d",
-      "size": 2039
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.1/description.md",
-      "sha256": "cfb5a5ff5a05305c53d01403a7cab8dafe35b94d51b4b53b4861219f60b669e8",
-      "size": 5541
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.1/manifest.json",
-      "sha256": "36ea41c3eb86e60d88bb8c4010116636cda392b370e518efc71abf3eecbf97b7",
-      "size": 3266
+      "sha256": "9407df1c193f7d874d855c383f5226d4a1924e4aa7624c7d2fd2613e75c19959",
+      "size": 877
     },
     {
       "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/changelog.md",
-      "sha256": "3d9935b2fd786a4f306f24ef40e011459aeeea6dc6698629e40bbdf1eb5e7bee",
-      "size": 676
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/dependencies.json",
-      "sha256": "070357e712ed9e3044f5262440d4d330b8328d37f5cee0a27ad9ef10c64b11c4",
-      "size": 2039
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/description.md",
-      "sha256": "8e680961f04351e3c2a10cbeb4596e35708ce5bb090f725743997be26ac4b8e6",
-      "size": 6550
-    },
-    {
-      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/manifest.json",
-      "sha256": "29fdaf77e3c428aa501efe9445a82af78e73b8c1cf8ed354499c384102f90e38",
-      "size": 3265
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/manifest.json",
-      "sha256": "6fd0124c66e29bf2d90a6fb4d6f3a7527d7b6851c391416a3e340cd6fa677a19",
-      "size": 882
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.1/changelog.md",
-      "sha256": "28ff81cc7fc4d8f04dd8e28a01a3da87ff71170a167bea652783b7572b5f0e44",
-      "size": 723
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.1/dependencies.json",
-      "sha256": "7ef536d6961753e3d3f3423c308e5eb08b674e92c601f7b06b59b0f3aad7b77e",
-      "size": 2182
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.1/description.md",
-      "sha256": "c161127bba1589e21854b338f33cb6379c68de40ab00e0759672a26f577b5701",
-      "size": 6517
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.1/manifest.json",
-      "sha256": "31364002f09ac8530069aafe9a8d9e753f8b58639931fcc5ceed4d1a56e554d4",
-      "size": 1513
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/changelog.md",
-      "sha256": "7ef5cd64b29f5dc96513d6a2d9dfd9cb2a480de553a5b2bc6c2a82c4c767d31c",
-      "size": 1447
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/dependencies.json",
-      "sha256": "723780c4b2527d208c8074d4dbadaf8de115722b594d7a27e532199d41e0f832",
-      "size": 2182
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/description.md",
-      "sha256": "cb790eb12fc337fd0f63140d1230f445c13806b61f937895b0321ecdaddf5c3f",
-      "size": 8522
-    },
-    {
-      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/manifest.json",
-      "sha256": "4721cccbc13b7462da513f571f0bb7da74822712dd70dbc45964e1217c0c8342",
-      "size": 3232
-    },
-    {
-      "path": "plugins/com.kickfireice.vesktop-bridge/manifest.json",
-      "sha256": "e060adead05282046cc8f6aa9bf36fcf3b2dd89322e5780234c71be40c6db99e",
-      "size": 909
-    },
-    {
-      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/changelog.md",
-      "sha256": "33d36870b7613a6904181755aa581ef94f4ed052fb3636b0a7be47eac49862ce",
-      "size": 8
-    },
-    {
-      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/dependencies.json",
-      "sha256": "1bdb549c8590a21027f1a38fdb7c76afcfa70267c2a72d4ecef07e25856a8af9",
-      "size": 1678
-    },
-    {
-      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/description.md",
-      "sha256": "0b1be2ad296018670a3c2b330eb6a51ade07a93c3959f9cb0d24ed95df160eaf",
-      "size": 12075
-    },
-    {
-      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/manifest.json",
-      "sha256": "a88af155c08eb4c17eadd984c021a1a5cfd1bee59213883cc9d78bb6690a5598",
-      "size": 1886
-    },
-    {
-      "path": "plugins/com.kickfireice.wavelink-bridge/manifest.json",
-      "sha256": "b6556f3007bcba4a86249f6ea41e3ca93c1b0906500be85e9b3cd215073414ce",
-      "size": 814
-    },
-    {
-      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/changelog.md",
-      "sha256": "192d71b5bc263f47e19ae849531b9fa4efcc402be31d0753e5ba6e65713881ae",
-      "size": 16
-    },
-    {
-      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/dependencies.json",
-      "sha256": "0b224134a640e006c0e8c9f432241353cc1b5e520b1650ef8643d7a5038fa611",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/description.md",
-      "sha256": "ade89c7a7eb97de81aaf59b361d6940f859bb40fcb91a19aa0aab9bb8f350457",
-      "size": 9623
-    },
-    {
-      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/manifest.json",
-      "sha256": "e1b1b4f61bf91cd9a527c760bd6ceb19803e9239180dc76e6bdf2e61143017b3",
-      "size": 1544
-    },
-    {
-      "path": "plugins/com.knowledgezip.mixalune-control/manifest.json",
-      "sha256": "2b6719dee202a61572ada87aca1c51c86603e83606232baecd250b296c1216fd",
+      "sha256": "d174936c3dfad2246f8dcfcbd9b2bba35a1ea067e696e11d0892d11217ec2dee",
       "size": 682
     },
     {
+      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/dependencies.json",
+      "sha256": "edf4090f8a317449bef325304b37a91bd7da18bce1aab0a4479d84cec81dbde2",
+      "size": 2121
+    },
+    {
+      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/description.md",
+      "sha256": "61583130024b0e5ed79db9536ad803298f3274dc1febd2598136fb1518e5b66c",
+      "size": 6628
+    },
+    {
+      "path": "plugins/com.keystonedigital.powertoys/versions/1.0.2/manifest.json",
+      "sha256": "4b01a0d634d3858137b7e3232d4e0ded91f542d7082e2836d66ff8cc9ece4a58",
+      "size": 3085
+    },
+    {
+      "path": "plugins/com.keystonedigital.razer/manifest.json",
+      "sha256": "2d57f8b9bcf0a74f200dc01d6d2c03d8ee67feaaac3f6e769c40f934a82cc79f",
+      "size": 915
+    },
+    {
+      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/changelog.md",
+      "sha256": "523c4f642948925eb94d8757249da3b40c198e9fdec58aa514539d01b65d390d",
+      "size": 1470
+    },
+    {
+      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/dependencies.json",
+      "sha256": "fc036c689e923c41e20b6bb3ca9dd97a149613aea16a719fa28a94f59102d6b2",
+      "size": 2270
+    },
+    {
+      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/description.md",
+      "sha256": "86ae263967f23c5bb7182b8a65068567caae4560875cc4531375d2c4a9b46435",
+      "size": 8613
+    },
+    {
+      "path": "plugins/com.keystonedigital.razer/versions/1.0.13/manifest.json",
+      "sha256": "5ccf094a119a74047dfec32d41d845f0c77f8da514b240ee0402c91062b4931b",
+      "size": 3063
+    },
+    {
+      "path": "plugins/com.kickfireice.vesktop-bridge/manifest.json",
+      "sha256": "584bf79886efa972d89d3e5b24c34222f91125c601043a50b4c70e80089e4e82",
+      "size": 944
+    },
+    {
+      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/changelog.md",
+      "sha256": "3e358a27202e24501848860102ff1f106030aa75c92633e11a6794494f23717f",
+      "size": 9
+    },
+    {
+      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/dependencies.json",
+      "sha256": "2ce83503c1b49bba0c693d49135f36cb1ef9e7ded3371adcba3c09bc5e3f9c88",
+      "size": 1747
+    },
+    {
+      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/description.md",
+      "sha256": "3fb222c1d663f860a961c161f27555d75e3745ca6b36f0be09b45f4f1f85ef32",
+      "size": 12332
+    },
+    {
+      "path": "plugins/com.kickfireice.vesktop-bridge/versions/1.0.5/manifest.json",
+      "sha256": "5e94aa670aa5d7adb4cf71695c0877b9c3c9e9817789617bb42fbfc886a530bf",
+      "size": 1805
+    },
+    {
+      "path": "plugins/com.kickfireice.wavelink-bridge/manifest.json",
+      "sha256": "f796c0f3f480c84ef6a7c8bc08d62771dcf62ca08d1c6c7a85649361450f8c81",
+      "size": 846
+    },
+    {
+      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/changelog.md",
+      "sha256": "29da697bdbb6178d15495a7f59a0b6b8e9c76fff5163902f624eb21cbfa9712c",
+      "size": 17
+    },
+    {
+      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/dependencies.json",
+      "sha256": "cf2be858e4b7d2cc1aca52b842cd2bf5a5ea5b5d4a4c256f0f4082171254362e",
+      "size": 1841
+    },
+    {
+      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/description.md",
+      "sha256": "753fb6d7611b15591477b53446012b57314d95f6a1ccc4fb6dfff94bd132fc0a",
+      "size": 9829
+    },
+    {
+      "path": "plugins/com.kickfireice.wavelink-bridge/versions/1.0.17/manifest.json",
+      "sha256": "841ccbd14a858b7e023066b34cff899219543d93c72d2094a0f7cfff5dc27ca6",
+      "size": 1489
+    },
+    {
+      "path": "plugins/com.knowledgezip.mixalune-control/manifest.json",
+      "sha256": "db180ce39ea3a22086dc49fad849ce807b3f79716acc8077a1a08bdd64f6a13c",
+      "size": 707
+    },
+    {
       "path": "plugins/com.knowledgezip.mixalune-control/versions/0.2.1/changelog.md",
-      "sha256": "88a7f38c2bfeacf0127c653aab8f15104610200ded6abc18f7848ccbbbe44857",
-      "size": 900
+      "sha256": "470eda6823deba66a78b7227817120fd94b43acec7b87d9360008591be9cbb8f",
+      "size": 907
     },
     {
       "path": "plugins/com.knowledgezip.mixalune-control/versions/0.2.1/dependencies.json",
-      "sha256": "f66397c23b1e9d18e10e4dd7797d1029b57dc501d7d49d691875c3489b9e5b67",
-      "size": 1770
+      "sha256": "a37111478b393f2b83f79346dbbe4fb4b7c88db287a0c6640840c7f874e2175f",
+      "size": 1841
     },
     {
       "path": "plugins/com.knowledgezip.mixalune-control/versions/0.2.1/description.md",
-      "sha256": "dabb491321d39b4a91c1b02213a8b7febb79a8e5660362a472edff6baeec2f6e",
-      "size": 3634
+      "sha256": "80a2bbd8b9f6e2087f3c8adbea9ef6ae4ffd3b6f1d2239d1fea0d17a4d0f27cf",
+      "size": 3688
     },
     {
       "path": "plugins/com.knowledgezip.mixalune-control/versions/0.2.1/manifest.json",
-      "sha256": "cdd1ce8e52bcdb94c95971da58b988b76eb9c7091b3e141b3b22d2e16bec25fc",
-      "size": 1906
+      "sha256": "31522682bd5f2d4e984daddbce22a80cfa7474ce42a01b6df1bdfd3128e85331",
+      "size": 1822
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/manifest.json",
-      "sha256": "34e130d0381440c403a42300b153f3983f42a9a3f14042d3052662084a107139",
-      "size": 802
+      "sha256": "e44541ecec6902ee86a97bccab6b5f53b7626a88592ce779092efcd63ab5dcff",
+      "size": 834
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/versions/1.5.9/changelog.md",
-      "sha256": "71c2c3de55603bbdaca857c021152df49d1b8df7b280d2c08182ca32cc6d0552",
-      "size": 230
+      "sha256": "dbdfd71ddc9ff96656b7451abcc54cc62b1aec1f44a95d0555b1a1c1999e4221",
+      "size": 231
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/versions/1.5.9/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
+      "sha256": "c4c604b885c4f454192b6d76f0916c56315bfa56d46b669a615b13459ca0e12e",
+      "size": 1841
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/versions/1.5.9/description.md",
-      "sha256": "b10c577d947de38be12071331ad945240fa282a4ecc627d1dc9465847dce3027",
-      "size": 3982
+      "sha256": "0acbd115b1b763117a08d03c2f47b35e83bdd12bdf7a619cbf9bd86237efee86",
+      "size": 4062
     },
     {
       "path": "plugins/com.m-hume.windsurf-gauges/versions/1.5.9/manifest.json",
-      "sha256": "b347c8736154904a875f695b5be389eb84c5de08d4072cb9670d9ef6b29e399e",
-      "size": 1180
+      "sha256": "c8507cc43ddfa95b184223ce9325b749a6482e593e9e2964f194f6b3d6e21d0f",
+      "size": 1148
     },
     {
       "path": "plugins/com.multidisplayvcp.client/manifest.json",
-      "sha256": "ef874e86ee992fe44b48c5347591004fe8ba56bc50d82362579f3c29a8c1e550",
-      "size": 1238
+      "sha256": "f0f53c3c660507f7700a5a9edf8f7780c51f3693d07b823be6a0e9d8a3dbf0dd",
+      "size": 1280
     },
     {
       "path": "plugins/com.multidisplayvcp.client/versions/3.0.0/changelog.md",
-      "sha256": "feecb1e75f97e640ee3e6e56769753abc0499c607c5d09825a11af2c2976d0c7",
-      "size": 1279
+      "sha256": "375cf2bf6eec70a9f18b15b455ee2d7ec5d0bec8c1e123d6ffdd5ab3aafe8502",
+      "size": 1305
     },
     {
       "path": "plugins/com.multidisplayvcp.client/versions/3.0.0/dependencies.json",
-      "sha256": "d939de72d97ce9757f457c69721beea81a20669a20e58d58cf276b40440a62be",
-      "size": 3516
+      "sha256": "948e3bebf387832da2961ac4dff20612ecd98a56ddba882f09259bf9cc2883d4",
+      "size": 3660
     },
     {
       "path": "plugins/com.multidisplayvcp.client/versions/3.0.0/description.md",
-      "sha256": "de4385a482b93d175a2c56a7536ac1c0e177f3d6d962f33cad56020216811e33",
-      "size": 3620
+      "sha256": "be834de285d752333dc35d267f221e0f1f3cc16ccedb8f74734400c428830bd9",
+      "size": 3681
     },
     {
       "path": "plugins/com.multidisplayvcp.client/versions/3.0.0/manifest.json",
-      "sha256": "93d43f19255ec9f98c1cc2147b112fabe4ece7f2e4b2e4fc7c2d82e16ea899b7",
-      "size": 824
+      "sha256": "bac578d46982d04d125bd6be8aa95c6cb3b2d7d9213bf2e124abf56eef728700",
+      "size": 822
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/manifest.json",
-      "sha256": "7f3614e9374e257281a5de7400383b9108333be3cf9d10a5bafbdccf14dfe903",
-      "size": 868
+      "sha256": "ba0405612f2f22090183cf36fb96490c3be8029a5fd2cf3af9ff5b88949f3500",
+      "size": 900
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/versions/1.0.0/changelog.md",
@@ -1421,603 +1001,123 @@
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/versions/1.0.0/dependencies.json",
-      "sha256": "7d2705f4c53b10ff623acd4662948e5b228756416910e05bc0a0e3cc34b933d2",
-      "size": 1926
+      "sha256": "a09e1d1f9f86ea721d46d2470f7254b0277558576c2f24eb024d890b175f2a84",
+      "size": 2003
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/versions/1.0.0/description.md",
-      "sha256": "f58d90a80f2fb72c73609308181931c0f6fd624299d81d19a8a7e1d5aa252f31",
-      "size": 10358
+      "sha256": "968575ef2fefcb37797e10e3123e4fe84a90e9097258b999f97138488b215957",
+      "size": 10530
     },
     {
       "path": "plugins/com.mutedeck.mutedeck/versions/1.0.0/manifest.json",
-      "sha256": "844d783bff40948cf3f9b0d2ed61fed91c2b060c49503a26f96fd07acc63a6e5",
-      "size": 1831
+      "sha256": "5fc79e07791cfff7283c1b3331d8e44bf1f41c008b4c805f8084739e9a5b1651",
+      "size": 1759
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/manifest.json",
-      "sha256": "ae1a7b7a4bff4487aced3ceba6fd411878498b5e874d8bad1e4b6ca61066b5c2",
-      "size": 843
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.1/changelog.md",
-      "sha256": "76280248d2e9639d2a050c21d537e5086b5d77902f836e93abf14681ef83a460",
-      "size": 128
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.1/dependencies.json",
-      "sha256": "e672544b1321b47597df416f62cf8ff9dbb86b732aa3766eb799c7ae89df5169",
-      "size": 1900
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.1/description.md",
-      "sha256": "e0b2cbb3ab10a0d12f838db7b2bae2b29d326f0951c403be61c9817b870e228e",
-      "size": 20265
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.1/manifest.json",
-      "sha256": "4c9e2382eed9c067c1af6cf09a2bca1f492ffab9738169b643915de90b94670d",
-      "size": 796
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.2/changelog.md",
-      "sha256": "356c2da73e9a0a2021d182d95d2cf94306a9dc2d1dacac9c1a80ed1f1f1c50bd",
-      "size": 90
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.2/dependencies.json",
-      "sha256": "487ca52cfa476e29d41182fafdfa76b3aacbb738d99b89163c18eeff13ff795a",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.2/description.md",
-      "sha256": "e0b2cbb3ab10a0d12f838db7b2bae2b29d326f0951c403be61c9817b870e228e",
-      "size": 20265
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.0.2/manifest.json",
-      "sha256": "e1b3d90610e68a98025452f5137385f8312c6224d2fca972cee9cb59d1c717d1",
-      "size": 2234
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.1.0/changelog.md",
-      "sha256": "491f07ca692e982de406f027e0fa70cd6de917a381f983204227ddf123647018",
-      "size": 1024
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.1.0/dependencies.json",
-      "sha256": "487ca52cfa476e29d41182fafdfa76b3aacbb738d99b89163c18eeff13ff795a",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.1.0/description.md",
-      "sha256": "e0b2cbb3ab10a0d12f838db7b2bae2b29d326f0951c403be61c9817b870e228e",
-      "size": 20265
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.1.0/manifest.json",
-      "sha256": "640234f19be66a9c2b09275d1d2ea5ce6b9a52d372e298ec6ef7dd657d886168",
-      "size": 2234
+      "sha256": "64eb9a2f6752b8da2b45e3cb34ee7e4d7359f633c62e38ee029671057894ebc4",
+      "size": 877
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.10.0/changelog.md",
-      "sha256": "d6e1503bf478be69afc4678d25db2b4ebf185831e59c0a3e1d147a0f0cc0f9b8",
-      "size": 266
+      "sha256": "80c01b72aa0de33f802b27d6bd430b7c7daaa9683572aefb97c8850c53176a27",
+      "size": 271
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.10.0/dependencies.json",
-      "sha256": "45a4e3161f3641dac411ee08e8f3162fe6c1bf4395267832553a4ef8dd1ac20f",
-      "size": 1913
+      "sha256": "efeeb9f1136ce60262cca62135162b59eac5c32789de5754173879542096d0b8",
+      "size": 1990
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.10.0/description.md",
-      "sha256": "34a29eefd00ef1cb0f110aee4aad8d792ce35de3572e30877b346b828b332a34",
-      "size": 30297
+      "sha256": "910f094b56ef2c23135b585207c82281aa6664ab7508be049151054cc04ec9bc",
+      "size": 30770
     },
     {
       "path": "plugins/com.pyflat.device-battery-info/versions/1.10.0/manifest.json",
-      "sha256": "ca7df4a3c3f4c217206453e98b4e86b0bd96446060340820c63b76047ca942fd",
-      "size": 1891
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.3.0/changelog.md",
-      "sha256": "f700d7a0d05ad811877f39d549d4903bc50b585f213b466d246df9dc74f8ba6c",
-      "size": 171
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.3.0/dependencies.json",
-      "sha256": "487ca52cfa476e29d41182fafdfa76b3aacbb738d99b89163c18eeff13ff795a",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.3.0/description.md",
-      "sha256": "6f03dd3c42c3f6c52eff83d28f73349972d17f8f047c12da97094b7513dd9520",
-      "size": 20370
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.3.0/manifest.json",
-      "sha256": "2b8db224c34dfd02463574d76fb2c4650b6f5e8025a881b66e84cb73132628b4",
-      "size": 2234
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.4.0/changelog.md",
-      "sha256": "13f6bf29a98400880169765db67cfebfbf1358c3ba646c6385d524f443b7e039",
-      "size": 262
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.4.0/dependencies.json",
-      "sha256": "a0a9eca6347ec783f589e91ad72635d50f457998a1740da745269217c3af8c59",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.4.0/description.md",
-      "sha256": "e0844d5d6c7702e37d1063b638ad24b0b7b478c5e1d8058b0c2b14e7d2b9c521",
-      "size": 20409
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.4.0/manifest.json",
-      "sha256": "7a6e9327f03d1fc28f48ffc9188e5184b0b53f46686b7638c56a8a22e94eb5ed",
-      "size": 2235
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.5.0/changelog.md",
-      "sha256": "196a5276914884bfb2734f43f41404bc78f3552c75dea337232c4e408e408b83",
-      "size": 971
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.5.0/dependencies.json",
-      "sha256": "0a7957e61838db77f939e941ab8f72f7d6511f2c4e6e5735856370fe05bde195",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.5.0/description.md",
-      "sha256": "31d9412152d955232de5fb9d59c942a638d0144772d2646445bf2741572050a2",
-      "size": 26302
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.5.0/manifest.json",
-      "sha256": "6554f9690f5efa49a3672dd47303b3b2eaca5cfde6a075fb42f44417f89a942b",
-      "size": 1888
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.6.0/changelog.md",
-      "sha256": "ecb96a2391a17bf98d617c2976e22899281c56477abe707b6e38174de97f7cfd",
-      "size": 1258
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.6.0/dependencies.json",
-      "sha256": "40487bf311abc8b87c5bc8db3d1edd668235d9b7c69a1fb3ac89310b0b017f2c",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.6.0/description.md",
-      "sha256": "2888d313f6559905f15c353c07d5295540193fa653c7e27d05e9534804725f6e",
-      "size": 27333
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.6.0/manifest.json",
-      "sha256": "0edd9c4ff4317fad930373d33b973d4575e5b79932032b123d438c26dd7adf9f",
-      "size": 1888
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.7.0/changelog.md",
-      "sha256": "f1aef6cba97ca764570d4b249e6c66ece3081803ec1342e19a4d59cf7fb51443",
-      "size": 440
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.7.0/dependencies.json",
-      "sha256": "40487bf311abc8b87c5bc8db3d1edd668235d9b7c69a1fb3ac89310b0b017f2c",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.7.0/description.md",
-      "sha256": "bdc417c411ab7281de099ecb2eff40c3d01cf2cf4b3c6ca98110158c42de4ad4",
-      "size": 27607
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.7.0/manifest.json",
-      "sha256": "d2421c917a51fdefd1425d5188fd44a87d3f49e3d8665ce3bbc1ddfc16f89bbf",
-      "size": 1888
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.0/changelog.md",
-      "sha256": "c4e1fc935d347c12a454dd1fb7d4ada21411725349583e3a348ef556be525205",
-      "size": 867
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.0/dependencies.json",
-      "sha256": "45a4e3161f3641dac411ee08e8f3162fe6c1bf4395267832553a4ef8dd1ac20f",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.0/description.md",
-      "sha256": "d8da98cdc067460a8e5d06624cde150ed34d692092d0af0d498ba537f205e97b",
-      "size": 29805
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.0/manifest.json",
-      "sha256": "0817ef6b7425758265045df58573ac54d074604aaedf6dcf52acec92bdedd4e3",
-      "size": 1888
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.1/changelog.md",
-      "sha256": "4ff9117974f581d2682d9a9af45bdfa65cfa41b4499bb1f04323507f4ca7b517",
-      "size": 260
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.1/dependencies.json",
-      "sha256": "45a4e3161f3641dac411ee08e8f3162fe6c1bf4395267832553a4ef8dd1ac20f",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.1/description.md",
-      "sha256": "d8da98cdc067460a8e5d06624cde150ed34d692092d0af0d498ba537f205e97b",
-      "size": 29805
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.8.1/manifest.json",
-      "sha256": "73893ea1d963d41b43d206252fe9c9760b456a19edada77bcf695dd3520b05dd",
-      "size": 1888
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.9.0/changelog.md",
-      "sha256": "3d0a77d0c89f0da233c9cb3f1d289bc116cbe81f2725c66234aefaa7bd9f543e",
-      "size": 260
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.9.0/dependencies.json",
-      "sha256": "45a4e3161f3641dac411ee08e8f3162fe6c1bf4395267832553a4ef8dd1ac20f",
-      "size": 1913
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.9.0/description.md",
-      "sha256": "c95ac3b420e232d43490b1b7168722c5748204fb6e6e83fa44bb24b53fa92e93",
-      "size": 29991
-    },
-    {
-      "path": "plugins/com.pyflat.device-battery-info/versions/1.9.0/manifest.json",
-      "sha256": "2a0e8f39290a863002de981483931c8309d66217f7fd19fe104908bc28ee32b4",
-      "size": 1888
+      "sha256": "1b1989e9efc218a03b415abbd21e19b54eedc8ff3ae141c44e85d1294251544d",
+      "size": 1808
     },
     {
       "path": "plugins/com.pyflat.printer-control/manifest.json",
-      "sha256": "e4d86de5ddb363ee8d10c2497ca93e8c30e1406937d3f48a0d604d52e7c92833",
-      "size": 840
+      "sha256": "88afcdac1648985c94c6003c677d15b8d7c00d4f5423f307ea42f72d8763552f",
+      "size": 872
     },
     {
       "path": "plugins/com.pyflat.printer-control/versions/1.0.0/changelog.md",
-      "sha256": "334779634cc8ea6eca799b9b2ced164e602cb2bb3ebf5896c8a665d900126b95",
-      "size": 1438
+      "sha256": "a4f36454eea6b2fabd8b167f3f07ad1581cb4c9a905153bd08999ff8dc6d1bff",
+      "size": 1464
     },
     {
       "path": "plugins/com.pyflat.printer-control/versions/1.0.0/dependencies.json",
-      "sha256": "0b224134a640e006c0e8c9f432241353cc1b5e520b1650ef8643d7a5038fa611",
-      "size": 1770
+      "sha256": "cf2be858e4b7d2cc1aca52b842cd2bf5a5ea5b5d4a4c256f0f4082171254362e",
+      "size": 1841
     },
     {
       "path": "plugins/com.pyflat.printer-control/versions/1.0.0/description.md",
-      "sha256": "0c3ac8a79f8823aef9b5573c546b1441cd42c6af8e5b6b7ef0c223d653cca6ec",
-      "size": 8690
+      "sha256": "06ce7269c2a1b7e85095bafc74608ac84ce719416fc75047cc61fe3019362f75",
+      "size": 8842
     },
     {
       "path": "plugins/com.pyflat.printer-control/versions/1.0.0/manifest.json",
-      "sha256": "8017eae7acdfd1be351895613fe111302c6eb63cddea4c0051bbb0ff310f0957",
-      "size": 1520
+      "sha256": "c45846e9103e79e2ad969abbc03c68ff7ddb7e80f09c1a048a8590bedc4527ef",
+      "size": 1463
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/manifest.json",
-      "sha256": "a0cffea0c96ee9028e4ad0c1fe7b37098141609e3a0082d5f0b721d294512ca1",
-      "size": 800
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.0/changelog.md",
-      "sha256": "34239a54fd58e2b07350e3a7a513513674fec711434f027a66dd8c9ce907dc23",
-      "size": 524
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.0/dependencies.json",
-      "sha256": "229a1a238ac03153358972f70ccf65faedb8e9ae3701c13353bff22ea9002c08",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.0/description.md",
-      "sha256": "5b542679ae1ccf3b5b721d69e7829cb9875f09270cb7d12befb5dd946ba67bba",
-      "size": 21186
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.0/manifest.json",
-      "sha256": "53391655c726d4edc888645709df6978cbc7979b73e0f0d6c6e926eb58d28a43",
-      "size": 828
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.1/changelog.md",
-      "sha256": "ea6c7e775f8d1dccb8dd0b8c2773f9d5f0b60b8fbd4e41fa365da87fc3894a57",
-      "size": 242
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.1/dependencies.json",
-      "sha256": "229a1a238ac03153358972f70ccf65faedb8e9ae3701c13353bff22ea9002c08",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.1/description.md",
-      "sha256": "ef5f97c526adb3d95a437d8045435bdc810aaffb53c0558185507826218931a7",
-      "size": 20615
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.1/manifest.json",
-      "sha256": "94ba0f757e65eea5c2ed147ae79f8273a11209b814d2ebb7d3ff81be1b0b6729",
-      "size": 828
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.2/changelog.md",
-      "sha256": "baf2353469bf8f6d44278d4b285ac301e7138f4288b3e2df031c6d240e0e9fd8",
-      "size": 85
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.2/dependencies.json",
-      "sha256": "0b224134a640e006c0e8c9f432241353cc1b5e520b1650ef8643d7a5038fa611",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.2/description.md",
-      "sha256": "cbb8de5649b7034aef1ca909e698eb4dc4db47c1b4d0c38a3e0f837eafa74486",
-      "size": 21949
-    },
-    {
-      "path": "plugins/com.pyflat.system-hotkeys/versions/1.0.2/manifest.json",
-      "sha256": "ae1deea84c8c3e753ed90c8ff0956832f42ca3646e45feff9cf7dd8a65937a96",
-      "size": 828
+      "sha256": "e0ac81eda92ace47abd1288a3851aa105cc4790c6d9de9760b9a53b030870c20",
+      "size": 832
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.0/changelog.md",
-      "sha256": "edd7a21621a6d6bcc0e1a29aa5fd87f63bcf6a409678586d7d6bad7516a10e71",
-      "size": 217
+      "sha256": "fd417ef36f751f10a786761572879b50b501c44ca85501bd6707a388df56f302",
+      "size": 221
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.0/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
+      "sha256": "c4c604b885c4f454192b6d76f0916c56315bfa56d46b669a615b13459ca0e12e",
+      "size": 1841
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.0/description.md",
-      "sha256": "cce28debe835d17c207a6e7497622af573578885fdd6a3a4308069837b426353",
-      "size": 23567
+      "sha256": "b0d42dfb55195f3950f86e0248747d866a095e710f98b5477fa363973fe469bd",
+      "size": 23998
     },
     {
       "path": "plugins/com.pyflat.system-hotkeys/versions/1.1.0/manifest.json",
-      "sha256": "2746103b3dff420f356a7f91b9358fec250370866f977d3d912647678b13eee5",
-      "size": 1861
+      "sha256": "c93384a6cefbeb6f516f178be1e914c2d7a55d7e5581a5340a1fa357a4d7cb4b",
+      "size": 1780
     },
     {
       "path": "plugins/com.pyflat.system-media/manifest.json",
-      "sha256": "5c20e717838b0fc9257c93ec034b005d1975c0eaf0a89b4de2a7e893a0b5c210",
-      "size": 875
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.0.0/changelog.md",
-      "sha256": "f2aaa285d54aa87a8b0a16670ba9d94462923b0199b4143ea2a49786a4491ca5",
-      "size": 1814
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.0.0/dependencies.json",
-      "sha256": "317a24d456e841db9d34ec4a86f525c4f815fb6446dc155459aa93d9a2a4ba26",
-      "size": 1925
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.0.0/description.md",
-      "sha256": "d3510d65579f6b46cec69fe53d35498a6014c68a3e14bfe603430c83071dda82",
-      "size": 11045
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.0.0/manifest.json",
-      "sha256": "10c151e2e6fe6a4157ec59586faa90c2423965679ad4e7e170faf68e89d07aef",
-      "size": 1847
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.0/changelog.md",
-      "sha256": "37254656b10b5a156d4b1628fcd77dbf3a4cb8c84f1f66eabd6d12ca0462f7ed",
-      "size": 335
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.0/dependencies.json",
-      "sha256": "317a24d456e841db9d34ec4a86f525c4f815fb6446dc155459aa93d9a2a4ba26",
-      "size": 1925
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.0/description.md",
-      "sha256": "e9d92701a0ce49345f7266eeec83c5dfa1c9d50c7d2037dec25a79fa630d3ff1",
-      "size": 12474
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.0/manifest.json",
-      "sha256": "9b70024b00692c20ba58e63ff251bce68f6f63c4b8a2c88ec20d4d6b061e0749",
-      "size": 1847
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.1/changelog.md",
-      "sha256": "1b25e88ea308e468429c4e17af4236d13c072e4a49b1315cd1afd12fc1e617f3",
-      "size": 231
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.1/dependencies.json",
-      "sha256": "317a24d456e841db9d34ec4a86f525c4f815fb6446dc155459aa93d9a2a4ba26",
-      "size": 1925
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.1/description.md",
-      "sha256": "165210410646bd4de24c3b086c45947ea321c0956fcae5e095c565d3f04679a3",
-      "size": 12797
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.1/manifest.json",
-      "sha256": "218e6dbf3a916d478ad54709bb9d301a4570b7d4d679cd33868ae21694d2f244",
-      "size": 1847
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.2/changelog.md",
-      "sha256": "d972c281fa7930ba75260b505450964867db602bb74b6240e2948f5f67e70775",
-      "size": 224
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.2/dependencies.json",
-      "sha256": "317a24d456e841db9d34ec4a86f525c4f815fb6446dc155459aa93d9a2a4ba26",
-      "size": 1925
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.2/description.md",
-      "sha256": "165210410646bd4de24c3b086c45947ea321c0956fcae5e095c565d3f04679a3",
-      "size": 12797
-    },
-    {
-      "path": "plugins/com.pyflat.system-media/versions/1.1.2/manifest.json",
-      "sha256": "ab92cb3433cada235eec4eabb1b22d1a61406b371ee26b812b43b633ee413a2c",
-      "size": 1847
+      "sha256": "d9e64c4f12d4a01a786d170542837bdba6ad980a616446bb1f69a9229c74b7db",
+      "size": 909
     },
     {
       "path": "plugins/com.pyflat.system-media/versions/1.2.0/changelog.md",
-      "sha256": "a0234b5600fa81190f4e93c167f79f33bf4911a6f10e7d1333e2aa110ae9c61b",
-      "size": 202
+      "sha256": "a9bbbab9b110fb550a8085a235b5c974208ab695e0b5e5f7be415e0f1b178dea",
+      "size": 207
     },
     {
       "path": "plugins/com.pyflat.system-media/versions/1.2.0/dependencies.json",
-      "sha256": "e5074795834bc77caf9a842b4211450d6341935c6cf4414ed84e74af3b1ed160",
-      "size": 1925
+      "sha256": "d90a633b95fe05a2f0682c407008dda34f0bfd9b6128991fed95e9b58d78f255",
+      "size": 2002
     },
     {
       "path": "plugins/com.pyflat.system-media/versions/1.2.0/description.md",
-      "sha256": "b61cae1034e2659f844b4ae110c922efc59b5a885fdf9d3e8d79a3f2e79745eb",
-      "size": 13197
+      "sha256": "1e96a7b71a3faff6f7594e2397d5a732e225b78f52505b9be325eeb490f81235",
+      "size": 13396
     },
     {
       "path": "plugins/com.pyflat.system-media/versions/1.2.0/manifest.json",
-      "sha256": "3e60ad2a0a3c45f5f55e551773537fddfd87e59abae6856f74b16c86186f3765",
-      "size": 1848
+      "sha256": "6a6f843620f3185762a3a68eea15f9ed6cfb11c3b3490b63cd2a8b0cd64b6597",
+      "size": 1769
     },
     {
       "path": "plugins/com.sarti2004.dorideck/manifest.json",
-      "sha256": "92bef447c2c7eda2a4b880144ad1f9524b26001ee3c8e2a3c1bc3f9d56d81f04",
-      "size": 646
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.3.0/changelog.md",
-      "sha256": "5506b14bc1ed3b380cf87580d3dbee8ac9a9cda2d97badc3cd1563ad100455a3",
-      "size": 38
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.3.0/dependencies.json",
-      "sha256": "e52f7ee53918399842fe69ca79027ed32b8be74b2825443cd3d18611c9cd03bd",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.3.0/description.md",
-      "sha256": "afc576bfdbd3a458b8cb7f6890bdac3007cead2ecefa74c0512c1823acb05b39",
-      "size": 5426
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.3.0/manifest.json",
-      "sha256": "885a35626a8844ae43ad910ba0c98a3446b4491fac737463569c4da991104cb5",
-      "size": 1157
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.4.0/changelog.md",
-      "sha256": "58afdc4f0a022a53bde29e554a1646b74d58548154b816b606631f8126e3ef75",
-      "size": 68
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.4.0/dependencies.json",
-      "sha256": "51ee5b274d7556c5949b4a85b04cefd6042bc8b7b3f0a3558f54759dd0d70b89",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.4.0/description.md",
-      "sha256": "55cbd8ec1af5e75077d9492a850e1a52374f5d3c3a530e261927f8463f0062c5",
-      "size": 5576
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/0.4.0/manifest.json",
-      "sha256": "8b1163f394330511a75c693cbebab25272599e381dc5c7db05ba599c004a5a10",
-      "size": 1497
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.0.1/changelog.md",
-      "sha256": "6cb9630a77dff125e9ecec0257bc5579e07e997bac72f478272d2f3fc38282bc",
-      "size": 102
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.0.1/dependencies.json",
-      "sha256": "72c8ae96b9f56fa74bb084e0f90fda94689953cc605e0edb70d174bd86c4c0ff",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.0.1/description.md",
-      "sha256": "55cbd8ec1af5e75077d9492a850e1a52374f5d3c3a530e261927f8463f0062c5",
-      "size": 5576
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.0.1/manifest.json",
-      "sha256": "ca7463ad66e8bc9f9016244e0e006f938c1cc0c4ba1e63177b349142193be342",
-      "size": 1497
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.1.0/changelog.md",
-      "sha256": "624457a9f3325c18af0f3312bd9744817cf39a8845d0ff367d13a5cecd06194c",
-      "size": 270
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.1.0/dependencies.json",
-      "sha256": "a288029bed03f6adb007e8126049cb76dca24986b3daf542f854451973e1d65c",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.1.0/description.md",
-      "sha256": "8270866d1009e9e6619c45cd9a3d84a226fc92a2aa0c1d151c6788d6192481b2",
-      "size": 5691
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.1.0/manifest.json",
-      "sha256": "8c56ed0995d0f01b2784a700729be8d25150b3041f84e5a7b7b9effc917e76ef",
-      "size": 1839
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.2.0/changelog.md",
-      "sha256": "7cf760b47477b0c703fdecd6f9e2ddf0ca7b36ce14fce72503d209c6dc9061a2",
-      "size": 174
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.2.0/dependencies.json",
-      "sha256": "a288029bed03f6adb007e8126049cb76dca24986b3daf542f854451973e1d65c",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.2.0/description.md",
-      "sha256": "8270866d1009e9e6619c45cd9a3d84a226fc92a2aa0c1d151c6788d6192481b2",
-      "size": 5691
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.2.0/manifest.json",
-      "sha256": "9a40bb7ecf8f0a2521d82fdb29a8563e382c5dcfee173d3aa534912d2b718c9e",
-      "size": 1839
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.3.0/changelog.md",
-      "sha256": "d08d465a77acd65e257789c950d4e251d694593e74938702820e622e2f0f61eb",
-      "size": 84
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.3.0/dependencies.json",
-      "sha256": "a288029bed03f6adb007e8126049cb76dca24986b3daf542f854451973e1d65c",
-      "size": 2125
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.3.0/description.md",
-      "sha256": "3a380d284db9aba027c27a71b1b5d5777d418a85292b7c293366f34e4a4a0912",
-      "size": 5902
-    },
-    {
-      "path": "plugins/com.sarti2004.dorideck/versions/1.3.0/manifest.json",
-      "sha256": "6150341a68cc0d959944d07e4932eb21e15a0984e17720833c5d4f6b886f19a5",
-      "size": 2180
+      "sha256": "9fab3a43673421b35a3105b2e3a0e48cecc8fd8ad501451c521c2a91c13e68ce",
+      "size": 673
     },
     {
       "path": "plugins/com.sarti2004.dorideck/versions/1.3.1/changelog.md",
@@ -2026,43 +1126,23 @@
     },
     {
       "path": "plugins/com.sarti2004.dorideck/versions/1.3.1/dependencies.json",
-      "sha256": "752ce1564a8c53a88f9cc96d1c5ce9509d5c1052db26fcbf30d37f30c91d0eec",
-      "size": 2125
+      "sha256": "23c0f7ce48bbcb575e95c231080b11acec1b672897d5314ebef84e900a40a06d",
+      "size": 2209
     },
     {
       "path": "plugins/com.sarti2004.dorideck/versions/1.3.1/description.md",
-      "sha256": "3a380d284db9aba027c27a71b1b5d5777d418a85292b7c293366f34e4a4a0912",
-      "size": 5902
+      "sha256": "5f03fab9bb839f79d36a3e3bade720f5c9eb78aac1276bcf19cf42be1195b2cc",
+      "size": 6013
     },
     {
       "path": "plugins/com.sarti2004.dorideck/versions/1.3.1/manifest.json",
-      "sha256": "2abce7a8b9c5b8e8e44d44751fb7432fcae379b695f3ab44b50a4894a58114f2",
-      "size": 2179
+      "sha256": "214cd2c6bb648ee289d11c6bcbd0fb42695fb5e5b91bb2d32e4397d2c610cb5c",
+      "size": 2081
     },
     {
       "path": "plugins/com.sarti2004.metronome/manifest.json",
-      "sha256": "8abcb3acac03af8008f153abd9749fbe07451ae55dcf4a8197b0f1ad402d3567",
-      "size": 621
-    },
-    {
-      "path": "plugins/com.sarti2004.metronome/versions/1.0.0/changelog.md",
-      "sha256": "50edefd56242084b49f09e1312c152750da901b456c45505aab2d7d8553813bd",
-      "size": 14
-    },
-    {
-      "path": "plugins/com.sarti2004.metronome/versions/1.0.0/dependencies.json",
-      "sha256": "e3c59c34b3289904a7c582917338dfe2596c6f3f6d8b3b2444a13a5fb9c68c81",
-      "size": 2510
-    },
-    {
-      "path": "plugins/com.sarti2004.metronome/versions/1.0.0/description.md",
-      "sha256": "ba0a8b993bf814d75b88776cedd8647a321b9489c52aa4ffee4800e125bb3b8a",
-      "size": 597
-    },
-    {
-      "path": "plugins/com.sarti2004.metronome/versions/1.0.0/manifest.json",
-      "sha256": "3b0bc1a31fe4849d0caf3588a999c7c93215b7df739bf067f7a4d9e21a7989eb",
-      "size": 1170
+      "sha256": "5c1dacefe39872be06ccaee18559485a19b3532c409c47a19df32a38d4aa7571",
+      "size": 646
     },
     {
       "path": "plugins/com.sarti2004.metronome/versions/1.1.0/changelog.md",
@@ -2071,48 +1151,48 @@
     },
     {
       "path": "plugins/com.sarti2004.metronome/versions/1.1.0/dependencies.json",
-      "sha256": "e3c59c34b3289904a7c582917338dfe2596c6f3f6d8b3b2444a13a5fb9c68c81",
-      "size": 2510
+      "sha256": "ac35aafe151694b34841fd319a48c34a3b44497dd60d2a6c19ffbebfd854ca09",
+      "size": 2609
     },
     {
       "path": "plugins/com.sarti2004.metronome/versions/1.1.0/description.md",
-      "sha256": "d594de26c0a7b0a2d6e0031042cb7e14bca40a3151870801add61bca7f4b3421",
-      "size": 718
+      "sha256": "db69f13bafdb9846760123ec827929a2650fb950a539c9bd2cdff5660c4d831c",
+      "size": 747
     },
     {
       "path": "plugins/com.sarti2004.metronome/versions/1.1.0/manifest.json",
-      "sha256": "7abe80bae4f9e51d6f781a56af48bcaec290541d8975ef1bb1617fee0f35e0e2",
-      "size": 1170
+      "sha256": "b8b4373397ebc79a605e9f240f5bca6d40b0896ac84a6b4ed76630a19c843763",
+      "size": 1141
     },
     {
       "path": "plugins/com.squibsland.beefweb/manifest.json",
-      "sha256": "e7837527f2212474b4a3057c323c81f8bef968e235d8e2e6b23fd32650161227",
-      "size": 750
+      "sha256": "71ba55e041c3cd02d8c3be11846f283097f51c89c9507927f4438d79ec378afe",
+      "size": 780
     },
     {
       "path": "plugins/com.squibsland.beefweb/versions/0.0.4/changelog.md",
-      "sha256": "71830ff4cfdac4c470a21fd8c30891fdf3a77efdcf8c0d5f3418fa70f404d8f7",
-      "size": 333
+      "sha256": "59dd13a3268218697c514afcfffc6311c5bf4878ee7f593adf341339d3e66558",
+      "size": 342
     },
     {
       "path": "plugins/com.squibsland.beefweb/versions/0.0.4/dependencies.json",
-      "sha256": "5fcf0c3a008b86925cd7d02548e20f553ac58ada192b6ec181b388e737cea692",
-      "size": 1593
+      "sha256": "b3df574e7fe83069b19d2affef5e75ca82a3401abc14c5f2a4f9799a5be70554",
+      "size": 1658
     },
     {
       "path": "plugins/com.squibsland.beefweb/versions/0.0.4/description.md",
-      "sha256": "d927187e94bd967aaf0c00ca1b8f27d61581806b7af727cb34e1b6d4da1184e7",
-      "size": 5161
+      "sha256": "3b4161a73e0c419dae5650dc082002e39e4d635585e450528d576139b4db91a7",
+      "size": 5230
     },
     {
       "path": "plugins/com.squibsland.beefweb/versions/0.0.4/manifest.json",
-      "sha256": "8d2482158d575a4a1aed7fe30274eb5435f9bd27cdb6d87f7fc7d4c79c31cf61",
-      "size": 821
+      "sha256": "218fa5086b6b1c6c4f183aca85e236b3baf197423cf00bf495d5faa12b8c6358",
+      "size": 818
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/manifest.json",
-      "sha256": "bd6820cbec60b4b66bad3ad6837e1e8bfeae470bd685eaf798f93f91e76a7d0f",
-      "size": 763
+      "sha256": "812a212769178812d894ffee0a9b591fbdbbf77185fdb1f8c057f10cc0eff286",
+      "size": 792
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/versions/3.0.0/changelog.md",
@@ -2121,43 +1201,23 @@
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/versions/3.0.0/dependencies.json",
-      "sha256": "b6503e1e0aa8330a9a79543d8eb725081713a634a28fcd0eb625fdffbf99304f",
-      "size": 2550
+      "sha256": "00676bb841a227c43ecb807e4f89415f992e1f20da60f066cecddb2edc22aedf",
+      "size": 2652
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/versions/3.0.0/description.md",
-      "sha256": "2e8c59dc45d5c249d01ce9a8a268a0838118aaab9130cc989195719498ec1803",
-      "size": 5345
+      "sha256": "3dd404c396770ac7f40e205ac1d43499cf17a256271d59082ca6473d3644048b",
+      "size": 5473
     },
     {
       "path": "plugins/com.suchbyte.ghub-batteries/versions/3.0.0/manifest.json",
-      "sha256": "f1668ac1a716f5389b73b54723e6dc559d9674921f8ec78cbcf5456d349d42aa",
-      "size": 2210
+      "sha256": "1485ae98118bb11869dadeab74ad686ad58dbea7ed18ec24a61b052092fd0397",
+      "size": 2107
     },
     {
       "path": "plugins/com.suchbyte.macrogotchi/manifest.json",
-      "sha256": "57fd05d75a751244d9d0ba8f3efdf9e3b939f2de653b7b46e8d4d37786d58e99",
-      "size": 592
-    },
-    {
-      "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.0/changelog.md",
-      "sha256": "028c72331bdfe9872d138ee307270ab6b70f471af9cb185f06c50cb7b45b5baa",
-      "size": 500
-    },
-    {
-      "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.0/dependencies.json",
-      "sha256": "de8f2b117c2933a7db9e2d481b8a415a6af3bf4241ca6df1db158e2fc117d10e",
-      "size": 1802
-    },
-    {
-      "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.0/description.md",
-      "sha256": "83643f331dcc1df449d4d7671395e52a5e9dead8498b2f6531dad68da748618c",
-      "size": 1875
-    },
-    {
-      "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.0/manifest.json",
-      "sha256": "58c9d3e65268c8a51efbecfdb4e05bedab5ac21299021aabf44d49e1be7ed60f",
-      "size": 1662
+      "sha256": "abaac4f25ef9d47a1802cd98308f25f8809ed0908c37419abf1a222874916e62",
+      "size": 615
     },
     {
       "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.5/changelog.md",
@@ -2166,43 +1226,23 @@
     },
     {
       "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.5/dependencies.json",
-      "sha256": "195cfc6700cbcf99c85341441d29b20244c9d90bf885c49f3f44227a3edf1ce5",
-      "size": 1816
+      "sha256": "2dc209bc7ecb51a9ad907b658f22595b9a61f0782cdd827508fc5b24a393a83f",
+      "size": 1888
     },
     {
       "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.5/description.md",
-      "sha256": "83643f331dcc1df449d4d7671395e52a5e9dead8498b2f6531dad68da748618c",
-      "size": 1875
+      "sha256": "90d240c2c339868bf06262796970368d401ec6308a48bbd44edccf8d2995a9dc",
+      "size": 1907
     },
     {
       "path": "plugins/com.suchbyte.macrogotchi/versions/1.1.5/manifest.json",
-      "sha256": "dd39cac1da24a1bd3c741934302496cc61e086d9b0b1d62fe61e69559aa6a3e3",
-      "size": 1710
+      "sha256": "3b4180d3e63aea2a022206ec85bd7dcd488ae5b712e14387966300429567f695",
+      "size": 1774
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/manifest.json",
-      "sha256": "ab35de3a0a72a6b4f9617067e91d90c69f4858d7b9794f7776f65d820c431af9",
-      "size": 836
-    },
-    {
-      "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.0/changelog.md",
-      "sha256": "00fee2b43485eecb8110e695f51308829eb9b18f15daec8ec0d90392b92507ee",
-      "size": 259
-    },
-    {
-      "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.0/dependencies.json",
-      "sha256": "90fd2f9631192252e6dd1e02f29e005eee7873490b52f5bcb6320f55ea09340d",
-      "size": 5529
-    },
-    {
-      "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.0/description.md",
-      "sha256": "073513376453caa24be6b4be4d7bf404099d53235fa394bffe52ed11c374eafc",
-      "size": 16014
-    },
-    {
-      "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.0/manifest.json",
-      "sha256": "95e8eee83473a9eeb92e0e2b70325aa9c4146544bc1aadf55b37df6e235e183a",
-      "size": 2234
+      "sha256": "524958a4055ea99bb8b703031ccda588ef550ba0c9a26c9b337f897762241d75",
+      "size": 864
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.1/changelog.md",
@@ -2211,473 +1251,173 @@
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.1/dependencies.json",
-      "sha256": "90fd2f9631192252e6dd1e02f29e005eee7873490b52f5bcb6320f55ea09340d",
-      "size": 5529
+      "sha256": "89c9baa36da84f169e455282a6c1401cd6e70660a01cab856e97fc06a2a2537c",
+      "size": 5755
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.1/description.md",
-      "sha256": "073513376453caa24be6b4be4d7bf404099d53235fa394bffe52ed11c374eafc",
-      "size": 16014
+      "sha256": "cae81b581f13c958a0de69bc93b4ef62cd965082c890eb100e01d76b4db02915",
+      "size": 16337
     },
     {
       "path": "plugins/com.suchbyte.todo-list-plugin/versions/1.0.1/manifest.json",
-      "sha256": "c27239ff0350bb647064b7402ac3526a4c22a66eaeecbd0689977be038d582a8",
-      "size": 2234
+      "sha256": "62193b4f5e8770fcb23ce3b0a9a4fd702a037785dcf5276b3f73db828ace4696",
+      "size": 2124
     },
     {
       "path": "plugins/com.tabsik12.ets2-telemetry/manifest.json",
-      "sha256": "0c5c192616a1f908addb34c0ce171fb4c6332b008e98e4dcc416b787ad5314d6",
-      "size": 693
+      "sha256": "cb2d19a96a7b2f946c96a3d7e1781b4e2e659f7592ac76483a0f901c555d45a7",
+      "size": 722
     },
     {
       "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.10/changelog.md",
-      "sha256": "5a5f566b03c06db6001b0bfc48996d8caa6ae0d5d326532669d72b403904ec6f",
-      "size": 139
+      "sha256": "226e3477a368c490f62687bd3d456f0efce4625c06a218811b7855022c3f2a86",
+      "size": 140
     },
     {
       "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.10/dependencies.json",
-      "sha256": "834b1170486f38cf74583b4777835ca88ae31e7647a190be53899fe220fa8ad8",
-      "size": 1816
+      "sha256": "39c9df7b1327669b3b59f23f45565f0798496234c26d4827ed89ea16261e9c96",
+      "size": 1888
     },
     {
       "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.10/description.md",
-      "sha256": "83f491d07ec139ad06687e3752f1a96502c825ecdbe0bd9c3d85b3ee94d9c63f",
-      "size": 2635
+      "sha256": "56f82ff2cc979b6fb2f5139af00c991f01a4ca60a2fb1f445bc62fec3cb65aa3",
+      "size": 2711
     },
     {
       "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.10/manifest.json",
-      "sha256": "01a3f1a0cc39fc0988762e141f8765b39e19374a58b55c88cc72c7f12b5ddfc3",
-      "size": 1187
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.7/changelog.md",
-      "sha256": "7f6e6f8352da85d8721bf51b20178a07fc445bf6e5370ac550acc21acc7a636f",
-      "size": 113
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.7/dependencies.json",
-      "sha256": "96ca969c5b6e61cbbb9b5e04a339e21c76eb3c44a340a2a48e0bce7bf9d5a5ca",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.7/description.md",
-      "sha256": "32aa1d7357fdc34d668df05dc36506639bfbd722e1a33c239162d9e82409ae31",
-      "size": 1893
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.7/manifest.json",
-      "sha256": "1b17d859ef94b5f1a5e336700681838a9172aae0eb5cf14d2d702973032ae21f",
-      "size": 1184
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.8/changelog.md",
-      "sha256": "9a6973a8ed261cd6e2a4921e677f957ecb6a32ac340530e518b7b544aea2744a",
-      "size": 234
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.8/dependencies.json",
-      "sha256": "d702c132df0e0176b651d19ef6a0b9c4037b5b8476ad73b77d0ed1c42b300992",
-      "size": 1816
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.8/description.md",
-      "sha256": "32aa1d7357fdc34d668df05dc36506639bfbd722e1a33c239162d9e82409ae31",
-      "size": 1893
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.8/manifest.json",
-      "sha256": "6a4a82fed1d04239e66bf3985042d92c8dabf94fac1efb2ff5deb55cbb14126e",
-      "size": 1184
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.9/changelog.md",
-      "sha256": "139dee6a7253ba170acced57107e9c1aaf99747df01ac953636b4680a380d965",
-      "size": 113
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.9/dependencies.json",
-      "sha256": "834b1170486f38cf74583b4777835ca88ae31e7647a190be53899fe220fa8ad8",
-      "size": 1816
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.9/description.md",
-      "sha256": "67e15c4e5201f9a143fbca4feb8b27317d4784e983a4fdbf6d012e97b6265595",
-      "size": 1893
-    },
-    {
-      "path": "plugins/com.tabsik12.ets2-telemetry/versions/1.0.9/manifest.json",
-      "sha256": "b583cf113d9982bfbec490ccfa7bdc566fb81fbf892e3c33856ed2df62b98f5e",
-      "size": 1184
+      "sha256": "7d53eaa69b4bd119b4a24bc4ed9e4fa558302aaa0cfbe2b52de3c754904db5ca",
+      "size": 1155
     },
     {
       "path": "plugins/com.tabsik12.minecraft-macrolink/manifest.json",
-      "sha256": "fa32da283cbc2a63a621d9fafcf6ab2c023e6255f2160ac099d2b77aa4015a00",
-      "size": 734
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.0/changelog.md",
-      "sha256": "85a304b9ef4600c8a866ef53071a9cb4da8e664fa964d8e9974f2f796f393d24",
-      "size": 242
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.0/dependencies.json",
-      "sha256": "a5c92b1081f324da49d8fde1caacdb546e85cc48907c31a1e820c7c571129d2a",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.0/description.md",
-      "sha256": "8706335999c775b2afb869a358a56e7fd520ee8c018f3197ee7c69f2fc150bb2",
-      "size": 2685
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.0/manifest.json",
-      "sha256": "7c6bb0499b90f6390788150b06856914c4df250ce239769b4e5937f94dcdfc81",
-      "size": 849
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.1/changelog.md",
-      "sha256": "9ede5953b182eb4a2763147b0003f8d95b3facb4455956121915ff229655298f",
-      "size": 109
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.1/dependencies.json",
-      "sha256": "de1b7df674dd7b3cc619abe6af391096a2b5fcfa27b2f8f95a1c8f7088ccb2d4",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.1/description.md",
-      "sha256": "be09cc0b44b93fb4c6d7afeb929bac35c82cc8db2c63f0ffd7048a36970a466a",
-      "size": 2706
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.1/manifest.json",
-      "sha256": "bf01eaae634eebf4f64b5405ca5e22110494008f3a167593955c33c38aabd8b2",
-      "size": 849
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.2/changelog.md",
-      "sha256": "8c379b964abc8b56c2109bc06175ec6924f6d4566af442d004dcb45762d5ebec",
-      "size": 210
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.2/dependencies.json",
-      "sha256": "63a67c512deb589a7e76aea7bde255d1a53fb665305fd3b361ec445c3939b40c",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.2/description.md",
-      "sha256": "fa87978899c849a506ece8b27ba34c70833544cfe1280327c46b8147226ffcbe",
-      "size": 2721
-    },
-    {
-      "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.2/manifest.json",
-      "sha256": "a4ca6141c1b0920aa5f4800e67e6031bd15d911f4c08bd3ceb0c6e1871875101",
-      "size": 1204
+      "sha256": "7c3bab3e908957e2ae787da10b452f1e51e1050c04afd8827fa12fef2e6553a3",
+      "size": 763
     },
     {
       "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.3/changelog.md",
-      "sha256": "350823383472754fc891bb059210544896ff3a227fd41d1daa6dd1a64ddda873",
-      "size": 26
+      "sha256": "b9b43c0a7b3f462c141b994ce0ac80711a414045d83f3d994bdf8fcb12b9e42d",
+      "size": 27
     },
     {
       "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.3/dependencies.json",
-      "sha256": "63a67c512deb589a7e76aea7bde255d1a53fb665305fd3b361ec445c3939b40c",
-      "size": 1770
+      "sha256": "4f792cc17a55138979d8e68c6014469b00145af743676b13b2cceb943239a7da",
+      "size": 1841
     },
     {
       "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.3/description.md",
-      "sha256": "fa87978899c849a506ece8b27ba34c70833544cfe1280327c46b8147226ffcbe",
-      "size": 2721
+      "sha256": "4d87bafae45e96eac50bd0d436b017de002d3beff042d262460211729cfb3746",
+      "size": 2781
     },
     {
       "path": "plugins/com.tabsik12.minecraft-macrolink/versions/1.0.3/manifest.json",
-      "sha256": "3ba6925d86a56e6defd7935f99e9851a4e96d0598e8e0465a48e059c31141b64",
-      "size": 1204
+      "sha256": "dad3eab46c3aa7113e789ac64cb31663220c305ccb1f3b12e9838b2af93e0aaf",
+      "size": 1166
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/manifest.json",
-      "sha256": "7564a6f0cb9815890facdc20ec690a87d66729d7ed568b760f7f90378b5e7cde",
-      "size": 697
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.4/changelog.md",
-      "sha256": "047c3d59a734baf8ff5eceb2a5132d59820f94b7cf59e30a5d09874b9512c762",
-      "size": 83
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.4/dependencies.json",
-      "sha256": "a97cf804b99357164ae26d90dde0c43d442a97059dd3ba54e350366c29656c8e",
-      "size": 1876
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.4/description.md",
-      "sha256": "bcfa6199379cf5ff01a320e1ff4816fd21755c6f7a222c643e28bea599ae680a",
-      "size": 4381
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.4/manifest.json",
-      "sha256": "fd9f046e667833e3e102a1f66a3cd3bc15f05542d0e3bbdbfa8ceeec7b6cb4e0",
-      "size": 829
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.5/changelog.md",
-      "sha256": "5ba2a53198597e11945786737e793ab61ed1483b1544cbe9dd794075484eec19",
-      "size": 84
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.5/dependencies.json",
-      "sha256": "a97cf804b99357164ae26d90dde0c43d442a97059dd3ba54e350366c29656c8e",
-      "size": 1876
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.5/description.md",
-      "sha256": "bcfa6199379cf5ff01a320e1ff4816fd21755c6f7a222c643e28bea599ae680a",
-      "size": 4381
-    },
-    {
-      "path": "plugins/com.tabsik12.tuya-control/versions/1.0.5/manifest.json",
-      "sha256": "19d8cd88d1c61577e7704c7b3f963c3c0b84455b74f8dc4f3a3769e78161406c",
-      "size": 829
+      "sha256": "561c2e39ec62948702b286927d7e6bc1097dd44a76083c3b78375e245cfff0b5",
+      "size": 726
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.6/changelog.md",
-      "sha256": "97539bf698c3e6a90b1c2ea9faaf3382bfe026708b0ba8abb31c5ca014df5313",
-      "size": 73
+      "sha256": "c9aab7c707a19090872159c8bf0de20aacfd5857f945cc80551482a1a8f60dce",
+      "size": 74
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.6/dependencies.json",
-      "sha256": "dea7745979b42c4891d6a09a619c787396916e3c1c305eac115da861451550a6",
-      "size": 1876
+      "sha256": "a086d971b296c58a878ae46f4f124bb4fcac28a2b0a0268383dfb0ddb02cd15b",
+      "size": 1952
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.6/description.md",
-      "sha256": "bcfa6199379cf5ff01a320e1ff4816fd21755c6f7a222c643e28bea599ae680a",
-      "size": 4381
+      "sha256": "75ad672f3e30a7f9d71fd96cb4854d9efeba5117aadcd34891e0a8d0d5478d1d",
+      "size": 4500
     },
     {
       "path": "plugins/com.tabsik12.tuya-control/versions/1.0.6/manifest.json",
-      "sha256": "9b36a1fa3030dcc2a8e620e7c2bf66538a8dc7825dc5392a4659cf3635cf05d2",
-      "size": 1516
+      "sha256": "a7fda6c18cc2635d0970749eb9caf5e6ca4a09c070d6abfe08c46474629e57ab",
+      "size": 1460
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/manifest.json",
-      "sha256": "c7749a7338607f2a0f84bf27aa41f3eed807ebe7b5679286ba214aa64172eabc",
-      "size": 761
-    },
-    {
-      "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.4/changelog.md",
-      "sha256": "8a2f63583eed9fdcfdc3864fad1b58fcea74dd95dde465925fbe130269933d1a",
-      "size": 55
-    },
-    {
-      "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.4/dependencies.json",
-      "sha256": "96ca969c5b6e61cbbb9b5e04a339e21c76eb3c44a340a2a48e0bce7bf9d5a5ca",
-      "size": 1770
-    },
-    {
-      "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.4/description.md",
-      "sha256": "9e1ec2301f39eb7c1a4e2cf4fccdf64452df67fef3e687a82ebe27981028975e",
-      "size": 4577
-    },
-    {
-      "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.4/manifest.json",
-      "sha256": "7d217ecc6d0a9ea2a5c1d980039952389a597a9d1b5804ae02d3adede6560f2b",
-      "size": 874
+      "sha256": "e44808d9e607066fe48943e0133322dd3888a5e95102c43d58582f5293be9d6b",
+      "size": 788
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.5/changelog.md",
-      "sha256": "5cdeafbf8bcb8868cf30ad3eba3e9f7e8b11ecd4bdeb9ff8ab21683d3b1b106b",
-      "size": 37
+      "sha256": "b41da1e1e7173a722de93b253964d030db0d4a7753465a9ba0bf8463ec6cdbb4",
+      "size": 38
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.5/dependencies.json",
-      "sha256": "96ca969c5b6e61cbbb9b5e04a339e21c76eb3c44a340a2a48e0bce7bf9d5a5ca",
-      "size": 1770
+      "sha256": "eb7d42dfe866ec607fbfef37aeadaf3cfb091fc6c7842cc8d0940c31bc8195c3",
+      "size": 1841
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.5/description.md",
-      "sha256": "fbca7eafdc119245fcb54c4903b9abfe1a64f2a63346199c1da9710e1ce94635",
-      "size": 4562
+      "sha256": "d70d80dd194de728ae0428b0fc65a110b7261d95eed4112961d98748722c27c2",
+      "size": 4608
     },
     {
       "path": "plugins/com.yussefabdelwahab.comfyui-job-monitor/versions/1.0.5/manifest.json",
-      "sha256": "b73fd33aeaef5d21479b9482cc3e7c5c971feb6932ab0a3f39992821bce4ea0a",
-      "size": 872
+      "sha256": "7b3a57796ab6d3c06a7fd251ffd84c2242a1040d031f0ebc3304b07bcd7fb30d",
+      "size": 851
     },
     {
       "path": "plugins/com.yussefabdelwahab.image-slideshow/manifest.json",
-      "sha256": "ed08a0498d2dc7f4eb12b10d87a766e1de9b0f84d605c357c8bb25d7bdb714bb",
-      "size": 741
+      "sha256": "ec6377c2c8bdf647c794c0833e222f6552165aaa3b6d35fb65576fb93e188d40",
+      "size": 767
     },
     {
       "path": "plugins/com.yussefabdelwahab.image-slideshow/versions/1.0.3/changelog.md",
-      "sha256": "04e5e72cc870ba2a58b10c287cbec0ad6bcb2ce5eb88efcdeb2369377bbd639a",
-      "size": 28
+      "sha256": "723006bd1f29eb99b704edfec813432cd71b8d964dbc70d335114774af19538c",
+      "size": 29
     },
     {
       "path": "plugins/com.yussefabdelwahab.image-slideshow/versions/1.0.3/dependencies.json",
-      "sha256": "6e253ee4ac58b90587cfe40032b1b82ed8e6be401c18e2b3933bceac27dd0aff",
-      "size": 2354
+      "sha256": "0f146c5415e58a2b0f82e614ff7227945fccd41919bc011706951142b9d57928",
+      "size": 2447
     },
     {
       "path": "plugins/com.yussefabdelwahab.image-slideshow/versions/1.0.3/description.md",
-      "sha256": "61bebb7a63803880101a226276526be548c97932ddd80b06fd2aa6220be05f22",
-      "size": 4469
+      "sha256": "dc2e432dfd2b1712b75f5405d5ad9072aedff296492d36decf924dd13776a138",
+      "size": 4512
     },
     {
       "path": "plugins/com.yussefabdelwahab.image-slideshow/versions/1.0.3/manifest.json",
-      "sha256": "b5b33a7c8a8bf684dd1b46042864444d6a6eb8eb7efadd4b3bf13ebcc38a82b6",
-      "size": 2996
+      "sha256": "93d033bfb00d9aeb4a238f34cc83223768b19f0ec68a1d4e96ab73b224a83e38",
+      "size": 2829
     },
     {
       "path": "plugins/com.yussefabdelwahab.nvidia-smi-tool/manifest.json",
-      "sha256": "d3dc98438681248236121daa28b2f1ec674a8c6681869ab041712aa961c2ed4b",
-      "size": 679
+      "sha256": "a8b13156202dd7e07c73bc478fa17961d56e97a4c0ab46b2b0944ee36f15e4fc",
+      "size": 704
     },
     {
       "path": "plugins/com.yussefabdelwahab.nvidia-smi-tool/versions/1.0.3/changelog.md",
-      "sha256": "04e5e72cc870ba2a58b10c287cbec0ad6bcb2ce5eb88efcdeb2369377bbd639a",
-      "size": 28
+      "sha256": "723006bd1f29eb99b704edfec813432cd71b8d964dbc70d335114774af19538c",
+      "size": 29
     },
     {
       "path": "plugins/com.yussefabdelwahab.nvidia-smi-tool/versions/1.0.3/dependencies.json",
-      "sha256": "96ca969c5b6e61cbbb9b5e04a339e21c76eb3c44a340a2a48e0bce7bf9d5a5ca",
-      "size": 1770
+      "sha256": "eb7d42dfe866ec607fbfef37aeadaf3cfb091fc6c7842cc8d0940c31bc8195c3",
+      "size": 1841
     },
     {
       "path": "plugins/com.yussefabdelwahab.nvidia-smi-tool/versions/1.0.3/description.md",
-      "sha256": "250c9020dc58889881bf039a9ad874d6ea67db7488aabe0e911a424e4e31e169",
-      "size": 4122
+      "sha256": "c0324db9a9919f8c1b880f8405a627ed71dfc4d5b96edf7ada059e1ffbb60dee",
+      "size": 4167
     },
     {
       "path": "plugins/com.yussefabdelwahab.nvidia-smi-tool/versions/1.0.3/manifest.json",
-      "sha256": "3b398c738f7e77eaa6d09313dde7b80600d2293d3969d2cd4c33015e1d48c6cd",
-      "size": 1219
+      "sha256": "eee73456f8f9358905f1040cc66cb7b5f93feb171edbd99247509629711018f4",
+      "size": 1177
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/manifest.json",
-      "sha256": "7bcb2c9b676ab0a748716e510666fe2008516ed6d788800d82d71b6fd27cadd3",
-      "size": 753
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.32.1/changelog.md",
-      "sha256": "181db15b66215a97c2a0188832c6ca29674211268162bd622ec86656b0876fdd",
-      "size": 1129
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.32.1/dependencies.json",
-      "sha256": "a78dc1871c5a4a2c59c9cba592cc4c83cf64d4e0927721e270d751893aa2b64b",
-      "size": 1724
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.32.1/description.md",
-      "sha256": "9f5888c0c17f641aeecd6773bb08e12e8d8c5465b158303aee92afb3695bc511",
-      "size": 5128
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.32.1/manifest.json",
-      "sha256": "d1d7463998c2916ea14d582e841e50293e7aac7fa2d9f0eb4a525dd832c52b32",
-      "size": 2213
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.35.1/changelog.md",
-      "sha256": "21a8d9c0a00e3ac7ebcc85914bb3aee0d92054f3ab6a2d83ebf71964235810be",
-      "size": 1686
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.35.1/dependencies.json",
-      "sha256": "733cb6aa2412e361cda67134713ab36b6cb16bcf82669cec7885f0cfaf285188",
-      "size": 1724
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.35.1/description.md",
-      "sha256": "5e9d68aced1587136c2103958d85a1f40ce43a2742d2506f951d069844bb44d5",
-      "size": 5315
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.35.1/manifest.json",
-      "sha256": "4956c5db27df9a2dbc1aad49eacaef04d286a92e6ff9e6b878df7e10c245ff03",
-      "size": 2213
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.36.4/changelog.md",
-      "sha256": "67f21a376fae66936ac92cd3b7fc3f7c334b2d20753009d684ae0ce4de6797a9",
-      "size": 1426
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.36.4/dependencies.json",
-      "sha256": "b965e79a77ec4405224cc99b27aeff5eca62949ad7b97bfc032e452bf935d76e",
-      "size": 3595
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.36.4/description.md",
-      "sha256": "4083f193de610eb1e1876cd6225e7c09a67ee542ff36e9a3bd39a57efa3c17ad",
-      "size": 5468
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.36.4/manifest.json",
-      "sha256": "d856253f1418e3a8618724df8e613ccde97cf60750932ff1cafed59a2cc334bd",
-      "size": 2213
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.37.0/changelog.md",
-      "sha256": "ce9438c2d27ba067b42d9a7f9264734e6be51df591031e6554ed2c9658cbef63",
-      "size": 1607
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.37.0/dependencies.json",
-      "sha256": "b965e79a77ec4405224cc99b27aeff5eca62949ad7b97bfc032e452bf935d76e",
-      "size": 3595
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.37.0/description.md",
-      "sha256": "4083f193de610eb1e1876cd6225e7c09a67ee542ff36e9a3bd39a57efa3c17ad",
-      "size": 5468
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.37.0/manifest.json",
-      "sha256": "41f2bec7a63e8b8e19ed681f2948dfb1777b9f5fc06be3e92da962ccfa5609e6",
-      "size": 2213
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.41.8/changelog.md",
-      "sha256": "1ab24ca9c1054e3cfa7ce7aa10d86c085e9ee966d1a1103a597851637a9ad459",
-      "size": 3086
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.41.8/dependencies.json",
-      "sha256": "64a2c68436b53837bc24038ed0272006e5b5f5fdebe90ada041cecef12e13071",
-      "size": 3595
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.41.8/description.md",
-      "sha256": "0b26abfa68ffe59d0cae463042cf64e7ec9483e43bbb4cfddd80c85b21a490a9",
-      "size": 5468
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.41.8/manifest.json",
-      "sha256": "daffbfb84e9cb58c00d82cffd13d38ba6944ed8139d5b730355eba8556f38cbf",
-      "size": 2899
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.47.2/changelog.md",
-      "sha256": "36786b4803484aba86fee4a4272dcd1e19ed0e10b2bd373878b3a433f63bfda5",
-      "size": 3439
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.47.2/dependencies.json",
-      "sha256": "c16a330a3d3f2054d975dd52d7826a8a8de0b33932047fbe735971d2dd36acf1",
-      "size": 3595
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.47.2/description.md",
-      "sha256": "169fb372b315cfa75e60d87d4114dd1e7854a76cfcc589db0d024b57d053483a",
-      "size": 5499
-    },
-    {
-      "path": "plugins/net.ziopuzzle.custombutton/versions/0.47.2/manifest.json",
-      "sha256": "7d33692e306044c7e99425c39e0ee4b4e9d34f4247608b31657d73da48b2b7e4",
-      "size": 3928
+      "sha256": "c2903a5e8de6c825e8757dfab2329b5606d3bd85468e3c664a9e984ca77ef636",
+      "size": 785
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.48.3/changelog.md",
@@ -2686,63 +1426,23 @@
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.48.3/dependencies.json",
-      "sha256": "bd6701fd4df445d7e946904c638243ebfe3b8ba4daa07d3047954cab33afce04",
-      "size": 3595
+      "sha256": "2a9e34c2550b7d649239d93c4dbc7204dee4b9e7ba056535d76220cb1bf55222",
+      "size": 3741
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.48.3/description.md",
-      "sha256": "457d58b62c2cdb7ed1f5a39d8fe66d825e4517bc4ae25a5536536c54808ae415",
-      "size": 5499
+      "sha256": "148cc0b30c69943d2b7ca0e0df513c4fc8dd07b38c1accbeef30e8780c75b540",
+      "size": 5581
     },
     {
       "path": "plugins/net.ziopuzzle.custombutton/versions/0.48.3/manifest.json",
-      "sha256": "28a60f78fdd94a0507ddd592524ede1377a934314fd30dd45340459007f68c3c",
-      "size": 3928
+      "sha256": "90d3b545c960900686ae8b30a56e0f59b105e197137d381dc162831bf4d3bdc0",
+      "size": 3705
     },
     {
       "path": "plugins/pro.daneo.teamspeak3plugin/manifest.json",
-      "sha256": "c2a1fcf7fff2223473001e0b81d7cba432be1d4784d201fbb6aa93b04f9ff078",
-      "size": 727
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.0/changelog.md",
-      "sha256": "48e01fa9740257ef9c41b240eeff73fcda37046f1f4c1cf2ea3a1237efac7fba",
-      "size": 19
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.0/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.0/description.md",
-      "sha256": "f9ff52b33f422fbfd141806c404e3ea77cf157f09026f60768ba4471bba10301",
-      "size": 1014
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.0/manifest.json",
-      "sha256": "8da719c8f6701f1e87d3b39ccf564f3d79d96f0c58aeda3597c3f408f9136a91",
-      "size": 1514
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.1/changelog.md",
-      "sha256": "27177e58a92fbc29b158f8484b75b000b219500cead1a45151086712d646a0d5",
-      "size": 153
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.1/dependencies.json",
-      "sha256": "ed747bb58f8e27fc2e5c175e2d108a0a1fa3c52676b8887638f7399027e541a8",
-      "size": 1770
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.1/description.md",
-      "sha256": "f9ff52b33f422fbfd141806c404e3ea77cf157f09026f60768ba4471bba10301",
-      "size": 1014
-    },
-    {
-      "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.5.1/manifest.json",
-      "sha256": "e44d9819edc2274e1a88f733b5e32a15c132e10a655b0115397e432a58c5e82f",
-      "size": 1514
+      "sha256": "da85278c68f337ccf9a4af8dcee26674d3568ae326bd68468eea6daa79b975ea",
+      "size": 757
     },
     {
       "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.6.0/changelog.md",
@@ -2751,23 +1451,23 @@
     },
     {
       "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.6.0/dependencies.json",
-      "sha256": "b1e41992c512526941daf5c4793c46a84e0389993ffa856932af20ea5ee64271",
-      "size": 1770
+      "sha256": "57e3f33d6cb06a21e015c039ea7bea1ced52e67d7e0245b60c54734a57f82453",
+      "size": 1841
     },
     {
       "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.6.0/description.md",
-      "sha256": "12bf3d11fedf75f4ed626d394137d09239df9c56b9c409e713b814507fefdb51",
-      "size": 1486
+      "sha256": "f966c28e2f2447ebc7e2def997639f74391ff0f91f996e55dca4db69167299e5",
+      "size": 1534
     },
     {
       "path": "plugins/pro.daneo.teamspeak3plugin/versions/0.6.0/manifest.json",
-      "sha256": "53411a079aa629cb89a7b38287db78067cb23472235706b4bd2601dd6b941af2",
-      "size": 2200
+      "sha256": "69d125a9fbebee43f6bf3e9b5bfac925caf9ae73bfa822a5acdfc073d623a7d4",
+      "size": 2098
     },
     {
       "path": "security.json",
-      "sha256": "2d495006076cd6639a243a59afa89691d8b211bc2026c684009396aac1e3970e",
-      "size": 151
+      "sha256": "8d2b9e048359ae0e65773ae86a956ba246c903afd9cd2de1852a3bb479739361",
+      "size": 158
     }
   ]
 }

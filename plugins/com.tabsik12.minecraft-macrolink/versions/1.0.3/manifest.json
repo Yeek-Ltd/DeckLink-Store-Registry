@@ -1,19 +1,19 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.minecraft-macrolink/1.0.3/com.tabsik12.minecraft-macrolink-v1.0.3.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.tabsik12.minecraft-macrolink-v1.0.3-aa793f8e2ae4.macroDeckPlugin",
   "sha256": "aa793f8e2ae4d4a459beb37d8399f968c39c45eeeb0d8158279f65a757a9358c",
   "size": 1049884,
   "uploadedAt": "2026-10-15T15:45:27.366757+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.minecraft-macrolink/assets/8df138d05bc37f5a-8df138d05bc37f5ab912092dfc23b32d60ebefd4dbaa79fa2cb7c5c93ef5ed03.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.tabsik12.minecraft-macrolink-v1.0.3-8df138d05bc3.svg",
       "sha256": "8df138d05bc37f5ab912092dfc23b32d60ebefd4dbaa79fa2cb7c5c93ef5ed03",
       "size": 807,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.tabsik12.minecraft-macrolink/assets/554452868809c48e-554452868809c48e9efe3b0416db78ea70c8f8aae3993c44d9695c39bd457261.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.tabsik12.minecraft-macrolink-v1.0.3-0-554452868809.png",
         "sha256": "554452868809c48e9efe3b0416db78ea70c8f8aae3993c44d9695c39bd457261",
         "size": 238557,
         "contentType": "image/png"

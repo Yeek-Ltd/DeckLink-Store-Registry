@@ -1,19 +1,19 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.jhnnr.calendar/1.0.0/com.jhnnr.calendar-v1.0.0.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.jhnnr.calendar-v1.0.0-f7219a844ba0.macroDeckPlugin",
   "sha256": "f7219a844ba0afb6e84259fb22a7943b2ac43d7ff215513d1de7fb456929c9a7",
   "size": 2449539,
   "uploadedAt": "2026-09-28T05:23:37.969529+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.jhnnr.calendar/assets/c6941a37f34ed6e4-c6941a37f34ed6e4ea03d412cb0e38e9a17a528599882db5b7c72a828815c55b.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.jhnnr.calendar-v1.0.0-c6941a37f34e.svg",
       "sha256": "c6941a37f34ed6e4ea03d412cb0e38e9a17a528599882db5b7c72a828815c55b",
       "size": 1017,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.jhnnr.calendar/assets/8715fa015d1d16eb-8715fa015d1d16ebba50da9d8b7d5d933bb01733dad1f7697f61e3d378996824.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.jhnnr.calendar-v1.0.0-0-8715fa015d1d.png",
         "sha256": "8715fa015d1d16ebba50da9d8b7d5d933bb01733dad1f7697f61e3d378996824",
         "size": 101907,
         "contentType": "image/png"

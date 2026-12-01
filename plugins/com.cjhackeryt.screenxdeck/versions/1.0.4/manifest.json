@@ -1,37 +1,37 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/1.0.4/com.cjhackeryt.screenxdeck-v1.0.4.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.cjhackeryt.screenxdeck-v1.0.4-5ca2de5c16e1.macroDeckPlugin",
   "sha256": "5ca2de5c16e17a2233f71a822893d9cff97143228edb9d57f1c665497a65f97f",
   "size": 1105668,
   "uploadedAt": "2026-10-16T16:36:36.600884+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/assets/0757f24228b627f3-0757f24228b627f3e49aa64d980dc8c6e528ab5cd3d2e3e019e338c4ebb9cd56.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.cjhackeryt.screenxdeck-v1.0.4-0757f24228b6.svg",
       "sha256": "0757f24228b627f3e49aa64d980dc8c6e528ab5cd3d2e3e019e338c4ebb9cd56",
       "size": 1009,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/assets/0843b6a3f8fdd607-0843b6a3f8fdd6070598003743f8c4feee03bffc821099e5d188d9f499b9eb6c.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.screenxdeck-v1.0.4-0-0843b6a3f8fd.png",
         "sha256": "0843b6a3f8fdd6070598003743f8c4feee03bffc821099e5d188d9f499b9eb6c",
         "size": 1662416,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/assets/780bdfe95e2cc6a8-780bdfe95e2cc6a8d6f47b9cab0eae181a21e685ce274f03ec6162e7bb0946b2.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.screenxdeck-v1.0.4-1-780bdfe95e2c.png",
         "sha256": "780bdfe95e2cc6a8d6f47b9cab0eae181a21e685ce274f03ec6162e7bb0946b2",
         "size": 1804929,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/assets/b737dfa9895970ae-b737dfa9895970ae1f708a7fb2e4c74747208d49d5e8bf6b217f51e547925ab9.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.screenxdeck-v1.0.4-2-b737dfa98959.png",
         "sha256": "b737dfa9895970ae1f708a7fb2e4c74747208d49d5e8bf6b217f51e547925ab9",
         "size": 83228,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.cjhackeryt.screenxdeck/assets/e5bd3dcd93a12fbc-e5bd3dcd93a12fbc820412897212cb756fe9759e774c9405d81a3302b660c1f3.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.cjhackeryt.screenxdeck-v1.0.4-3-e5bd3dcd93a1.png",
         "sha256": "e5bd3dcd93a12fbc820412897212cb756fe9759e774c9405d81a3302b660c1f3",
         "size": 45518,
         "contentType": "image/png"

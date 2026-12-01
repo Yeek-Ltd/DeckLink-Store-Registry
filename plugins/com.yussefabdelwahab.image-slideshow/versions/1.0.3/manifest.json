@@ -1,49 +1,49 @@
 {
   "$schema": "../../../../schemas/release.schema.json",
-  "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/1.0.3/com.yussefabdelwahab.image-slideshow-v1.0.3.macroDeckPlugin",
+  "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/plugins-com.yussefabdelwahab.image-slideshow-v1.0.3-45a0ca0f563a.macroDeckPlugin",
   "sha256": "45a0ca0f563adad87d0fb0980852ad5ef2f1eacf223310faaee5ca3f333ed6b5",
   "size": 47048274,
   "uploadedAt": "2026-09-27T07:46:39.850825+00:00",
   "media": {
     "icon": {
-      "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/421a23819146f5be-421a23819146f5be3956b21d32b2558e1953391c8be1c9e930c7dd21aec61ec2.svg",
+      "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/icon-com.yussefabdelwahab.image-slideshow-v1.0.3-421a23819146.svg",
       "sha256": "421a23819146f5be3956b21d32b2558e1953391c8be1c9e930c7dd21aec61ec2",
       "size": 342,
-      "contentType": "image/svg\u002Bxml"
+      "contentType": "image/svg+xml"
     },
     "screenshots": [
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/036442afb8146670-036442afb8146670c0c570ebc3547d14b534a3dd5918a567e08c8d8fa174b10b.jpg",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-0-036442afb814.jpg",
         "sha256": "036442afb8146670c0c570ebc3547d14b534a3dd5918a567e08c8d8fa174b10b",
         "size": 1975508,
         "contentType": "image/jpeg"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/fde5fb938c3f0d1c-fde5fb938c3f0d1ce3b45629c85be737a9180fb17705894f14bdb70501acf754.jpg",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-1-fde5fb938c3f.jpg",
         "sha256": "fde5fb938c3f0d1ce3b45629c85be737a9180fb17705894f14bdb70501acf754",
         "size": 1708153,
         "contentType": "image/jpeg"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/8b666b47312831d6-8b666b47312831d6e9e42f721886759f82a7c524784d6067d42e8f1537b11b74.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-2-8b666b473128.png",
         "sha256": "8b666b47312831d6e9e42f721886759f82a7c524784d6067d42e8f1537b11b74",
         "size": 470928,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/9ede22144e16c064-9ede22144e16c0642287a39d37d9fbd07f3f9ceb010f41e578d123e8dddd208f.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-3-9ede22144e16.png",
         "sha256": "9ede22144e16c0642287a39d37d9fbd07f3f9ceb010f41e578d123e8dddd208f",
         "size": 643629,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/17b4b690e86c260e-17b4b690e86c260eadccbe9e659e9dbe4b81dfe492a72a80d9ae8a3550744412.png",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-4-17b4b690e86c.png",
         "sha256": "17b4b690e86c260eadccbe9e659e9dbe4b81dfe492a72a80d9ae8a3550744412",
         "size": 13467,
         "contentType": "image/png"
       },
       {
-        "url": "https://store-assets.macro-deck.app/plugins/com.yussefabdelwahab.image-slideshow/assets/24500e65767ebcfc-24500e65767ebcfc4f37ed3943b1a7cd849cd95730dc9f899431c49fbd0b25e5.jpg",
+        "url": "https://github.com/Yeek-Ltd/DeckLink-Store-Registry/releases/download/catalog-v1/shot-com.yussefabdelwahab.image-slideshow-v1.0.3-5-24500e65767e.jpg",
         "sha256": "24500e65767ebcfc4f37ed3943b1a7cd849cd95730dc9f899431c49fbd0b25e5",
         "size": 1643702,
         "contentType": "image/jpeg"
